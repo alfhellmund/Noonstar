@@ -1,8 +1,8 @@
-# Starpath — Website
+# Noonstar — Website
 
-Statische Webseite für die App **Starpath** (App Store): Datenschutzerklärung, Support-Kontakt, Impressum.
+Statische Webseite für die App **Noonstar** (App Store): Datenschutzerklärung, Support-Kontakt, Impressum.
 
-Gehostet via **GitHub Pages**: <https://alfhellmund.github.io/Starpath/>
+Gehostet via **GitHub Pages**: <https://alfhellmund.github.io/Noonstar/>
 
 ## Repository
 
