@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Pravila o zaštiti privatnosti</h1>
-    <p data-quelle="45c231448297">Noonstar — verzija 1.4, stanje: <time class="stand" datetime="2026-10-30">30. listopada 2026.</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — verzija 1.6, stanje: <time class="stand" datetime="2026-12-23">23. prosinca 2026.</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Drugi jezici</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Dopuštenje možete u bilo kojem trenutku promijeniti ili povući u postavkama sustava pod <em>Privatnost i sigurnost → Lokacijske usluge → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Tlak zraka (barometar)</h3>
-    <p data-quelle="1fabc6fdbe9a">Ako u postavkama pod <em>Izvor tlaka</em> odaberete „Uređaj”, aplikacija Noonstar očitava tlak zraka s barometra iPada ili iPhonea. Za to sustav traži dopuštenje „Kretanje i kondicija”. Zadano je postavljeno „Stalno”; tada se ne očitava nikakav senzor.</p>
-    <p data-quelle="a02b92488227"><strong>Svrha:</strong> popravak izmjerene visine za refrakciju.</p>
-    <p data-quelle="a256755665e1"><strong>Pohrana:</strong> Svako novo motrenje preuzima posljednju izmjerenu vrijednost s vremenom mjerenja i podrijetlom. Na Macu ta funkcija ne postoji.</p>
-    <p data-quelle="0783b47a54e2"><strong>Pravna osnova:</strong> § 25. stavak 2. točka 2. TDDDG-a, članak 6. stavak 1. točka (b) GDPR-a; aplikacija očitava senzor samo uz vaše dopuštenje „Kretanje i kondicija” (vidi odjeljak 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Tlak zraka (barometar, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Ako u postavkama pod <em>Izvor tlaka</em> odaberete „Uređaj”, aplikacija Noonstar očitava tlak zraka s barometra iPada ili iPhonea. Za to sustav traži dopuštenje „Kretanje i kondicija”. Zadano je postavljeno „Stalno”; tada aplikacija Noonstar ne očitava nikakav senzor i ne preuzima vrijednosti iz aplikacije BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">Ako odaberete „BaroWatch”, aplikacija Noonstar u svako novo motrenje preuzima najnoviju izmjerenu vrijednost koju je aplikacija BaroWatch istog pružatelja pohranila na ovom uređaju. Za to obje aplikacije dijele prostor za pohranu na uređaju (spremnik grupe aplikacija); Noonstar ondje samo čita datoteku s vrijednostima tlaka i u nju ništa ne zapisuje. Datoteka za svaku vrijednost sadrži i vrijeme, izvor te – ako je poznata – nadmorsku visinu; Noonstar od toga koristi samo tlak, vrijeme i izvor. Kako bi „BaroWatch” nudila samo kada BaroWatch na ovom uređaju ima izmjerenu vrijednost iz posljednjih 30 minuta, aplikacija Noonstar čita tu datoteku i kada je odabran drugi izvor tlaka, sve dok su postavke prikazane. Pritom provjerena vrijednost služi samo za odluku hoće li se izvor ponuditi; ne pohranjuje se niti se preuzima u motrenje ili izračun. Ako uz odabrani izvor „BaroWatch” takva vrijednost ne postoji, Noonstar koristi barometar uređaja, a inače stalnu vrijednost; zato sustav pri odabiru „BaroWatch” traži dopuštenje „Kretanje i kondicija” ako o njemu još niste odlučili.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Svrha:</strong> popravak izmjerene visine za refrakciju i izračun tablica popravaka na zaslonu i u PDF-u.</p>
+    <p data-quelle="b95dfc74017b"><strong>Pohrana:</strong> Svako novo motrenje preuzima posljednju izmjerenu vrijednost s vremenom mjerenja i podrijetlom. Tablice popravaka računaju s posljednjom izmjerenom vrijednošću, a da je ne pohranjuju; kada se izdaju kao PDF, sadrže je (3.8). Na Macu ne postoji nijedan od ta dva izvora.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Pravna osnova:</strong> § 25. stavak 2. točka 2. TDDDG-a, članak 6. stavak 1. točka (b) GDPR-a; aplikacija očitava senzor samo uz vaše dopuštenje „Kretanje i kondicija”, a vrijednosti iz aplikacije BaroWatch preuzima samo ako odaberete „BaroWatch” (vidi odjeljak 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Navigacijski podaci: motrenja, serije motrenja, opažene pozicije, brodski dnevnik, putovanja</h3>
     <p data-quelle="85916c886e22">Ono što u astronavigaciji unesete ili izračunate aplikacija Noonstar pohranjuje u bazu podataka u spremniku aplikacije na uređaju (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Postavke</h3>
     <p data-quelle="1bd94280520d">Postavke kao što su jedinice, jezik, izgled, veličina fonta, visina oka, temperatura, tlak zraka, izvor tlaka, pogreška instrumenta te prikaz zvjezdane karte i slojeva karte aplikacija Noonstar pohranjuje u postavkama aplikacije na uređaju. Uz to postoje tehnički brojači koji ne napuštaju uređaj: broj pokretanja aplikacije (za trenutak zahtjeva za ocjenu, 4.3), trenutak posljednje Appleove isporuke podataka o performansama i broj dijagnostičkih poruka u njoj (4.2) te stanje prikaza savjeta za rukovanje.</p>
+    <p data-quelle="76452f253883">Osim toga, aplikacija Noonstar na uređaju pohranjuje kada je započelo probno razdoblje i je li puna verzija kupljena.</p>
     <p data-quelle="c4703aa8c25e"><strong>Svrha:</strong> primijeniti vaše zadane postavke pri svakom pokretanju; brojači određuju trenutak zahtjeva za ocjenu (4.3) odnosno pojavljuju se u dijagnostičkom izvješću (3.6), a već prikazani savjeti za rukovanje ne ponavljaju se.</p>
     <p data-quelle="725b0de52cfd"><strong>Pravna osnova:</strong> § 25. stavak 2. točka 2. TDDDG-a, članak 6. stavak 1. točka (b) GDPR-a (vidi odjeljak 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Pravna osnova:</strong> članak 6. stavak 1. točka (b) GDPR-a, podredno točka (f) (vidi odjeljak 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF izvoz</h3>
-    <p data-quelle="2b4a830da483">Aplikacija Noonstar na uređaju izrađuje PDF datoteke: efemeride dnevne stranice ili cijele godine, tablice popravaka, prazan obrazac za račun rukom i seriju motrenja iz astronavigacije. Serija motrenja sadrži vaša motrenja i pozicije; tablice popravaka sadrže postavljenu visinu oka, temperaturu i tlak zraka. Datoteka ide samo onamo kamo je pošaljete ili spremite putem Spremi, Podijeli ili Ispiši.</p>
+    <p data-quelle="2b1377e2aa9e">Aplikacija Noonstar na uređaju izrađuje PDF datoteke: efemeride dnevne stranice ili cijele godine, tablice popravaka, prazan obrazac za račun rukom i seriju motrenja iz astronavigacije. Serija motrenja sadrži vaša motrenja i pozicije; tablice popravaka sadrže postavljenu visinu oka i temperaturu te tlak zraka s kojim aplikacija upravo računa – uz izvor tlaka „Uređaj” ili „BaroWatch” to je posljednja izmjerena vrijednost (3.2). Datoteka ide samo onamo kamo je pošaljete ili spremite putem Spremi, Podijeli ili Ispiši.</p>
     <p data-quelle="da8cfa94d916"><strong>Svrha:</strong> ispisati, spremiti ili proslijediti stranice godišnjaka, tablice, obrazac i seriju motrenja.</p>
     <p data-quelle="725b0de52cfd"><strong>Pravna osnova:</strong> § 25. stavak 2. točka 2. TDDDG-a, članak 6. stavak 1. točka (b) GDPR-a (vidi odjeljak 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Aplikacija Noonstar distribuira se putem trgovine App Store. Kupnju, preuzimanje i ažuriranja obavlja Apple. Od Applea primamo samo zbirne statistike bez osobnih podataka.</p>
+    <p data-quelle="bb4e972307c1">Probno razdoblje i kupnju pune verzije obrađuje Apple putem App Storea. Aplikacija ondje samo provjerava vrijede li i od kada. Podatke o plaćanju ne primamo.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Podaci o rušenjima i performansama putem Applea</h3>
     <p data-quelle="39fe4d71db48">Ako ste u postavkama sustava pod <em>Privatnost i sigurnost → Analiza i poboljšanja</em> uključili „Podijelite s developerima aplikacija”, Apple nam stavlja na raspolaganje izvješća o rušenjima i zbirne podatke o performansama aplikacije. Bez te privole ne primamo ništa. Privolu ondje možete u bilo kojem trenutku povući.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Pravne osnove</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Obrada na uređaju</strong> (3.1–3.4, 3.8 i izrada dijagnostičkog izvješća u 3.6): Podaci ne dolaze do nas. Aplikacija ih pohranjuje na uređaju i pristupa im jer je to strogo potrebno za funkcije koje izričito koristite (§ 25. stavak 2. točka 2. TDDDG-a); ako se obrađuju osobni podaci, to je potrebno za korištenje aplikacije (članak 6. stavak 1. točka (b) GDPR-a). Lokaciju (3.1) i tlak zraka (3.2) aplikacija očitava samo uz vaše dopuštenje u sustavu.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Obrada na uređaju</strong> (3.1–3.4, 3.8 i izrada dijagnostičkog izvješća u 3.6): Podaci ne dolaze do nas. Aplikacija ih pohranjuje na uređaju i pristupa im jer je to strogo potrebno za funkcije koje izričito koristite (§ 25. stavak 2. točka 2. TDDDG-a); ako se obrađuju osobni podaci, to je potrebno za korištenje aplikacije (članak 6. stavak 1. točka (b) GDPR-a). Lokaciju (3.1) i tlak zraka uređaja (3.2) aplikacija očitava samo uz vaše dopuštenje u sustavu; vrijednosti tlaka iz aplikacije BaroWatch (3.2) preuzima samo ako odaberete taj izvor, a inače ih čita samo kako bi mogla ponuditi izvor u postavkama.</li>
       <li data-quelle="d26fb62490eb"><strong>Predmemorija izračuna</strong> (3.5): nema osobnih podataka; pohrana na uređaju prema § 25. stavku 2. točki 2. TDDDG-a.</li>
       <li data-quelle="b3ec8681c075"><strong>Dijagnostičko izvješće i poruke podršci kod nas</strong> (3.6, 3.7): članak 6. stavak 1. točka (b) GDPR-a (obrada vašeg upita o aplikaciji), podredno točka (f) (legitimni interes odgovaranja na upite i otklanjanja pogrešaka).</li>
       <li data-quelle="69cfaadb579d"><strong>Podaci o rušenjima i performansama putem Applea</strong> (4.2): vaša privola dana Appleu, članak 6. stavak 1. točka (a) GDPR-a.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Izmjene</h2>
     <p data-quelle="c700f3601a28">Ova pravila o zaštiti privatnosti prilagođavamo kad se promijene funkcije aplikacije ili pravni zahtjevi. Aktualna verzija dostupna je na ovoj adresi i povezana je u aplikaciji.</p>
-    <p data-quelle="dd114de91dc4">Verzija 1.4, stanje: <time class="stand" datetime="2026-10-30">30. listopada 2026.</time></p>
+    <p data-quelle="ea40d56dd1fa">Verzija 1.6, stanje: <time class="stand" datetime="2026-12-23">23. prosinca 2026.</time></p>
   </section>
 
   <footer>

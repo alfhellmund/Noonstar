@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Politica de confidențialitate</h1>
-    <p data-quelle="45c231448297">Noonstar — Versiunea 1.4, la data de <time class="stand" datetime="2026-10-30">30 octombrie 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — Versiunea 1.6, la data de <time class="stand" datetime="2026-12-23">23 decembrie 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Alte limbi</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Puteți modifica sau retrage oricând permisiunea în configurările sistemului, la <em>Intimitate și securitate → Servicii de localizare → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Presiunea atmosferică (barometru)</h3>
-    <p data-quelle="1fabc6fdbe9a">Dacă alegeți în Setări, la <em>Sursa presiunii</em>, opțiunea „Dispozitiv”, aplicația Noonstar citește presiunea atmosferică de la barometrul iPad-ului sau al iPhone-ului. În acest scop, sistemul solicită permisiunea „Mișcare și fitness”. Implicit este setată opțiunea „Fixă”; în acest caz nu este citit niciun senzor.</p>
-    <p data-quelle="a02b92488227"><strong>Scop:</strong> corecția de refracție a înălțimii instrumentale.</p>
-    <p data-quelle="a256755665e1"><strong>Stocare:</strong> fiecare observație nouă preia ultima valoare măsurată, cu momentul măsurării și originea. Pe Mac această funcție nu există.</p>
-    <p data-quelle="0783b47a54e2"><strong>Temei juridic:</strong> § 25 alineatul (2) punctul 2 din TDDDG, articolul 6 alineatul (1) litera (b) din RGPD; aplicația citește senzorul numai cu permisiunea dumneavoastră „Mișcare și fitness” (a se vedea secțiunea 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Presiunea atmosferică (barometru, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Dacă alegeți în Setări, la <em>Sursa presiunii</em>, opțiunea „Dispozitiv”, aplicația Noonstar citește presiunea atmosferică de la barometrul iPad-ului sau al iPhone-ului. În acest scop, sistemul solicită permisiunea „Mișcare și fitness”. Implicit este setată opțiunea „Fixă”; în acest caz, aplicația Noonstar nu citește niciun senzor și nu preia valori de la BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">Dacă alegeți „BaroWatch”, aplicația Noonstar preia în fiecare observație nouă cea mai recentă valoare măsurată pe care aplicația BaroWatch a aceluiași furnizor a salvat-o pe acest dispozitiv. În acest scop, cele două aplicații partajează o zonă de stocare pe dispozitiv (container pentru grupuri de aplicații); Noonstar citește acolo numai fișierul cu valorile presiunii și nu scrie nimic în el. Pentru fiecare valoare, fișierul conține și momentul, sursa și – în măsura în care este cunoscută – altitudinea; Noonstar folosește dintre acestea numai presiunea, momentul și sursa. Pentru a oferi opțiunea „BaroWatch” numai atunci când BaroWatch are pe acest dispozitiv o valoare măsurată în ultimele 30 de minute, Noonstar citește acest fișier și atunci când este aleasă altă sursă a presiunii, cât timp sunt afișate Configurările. Valoarea verificată cu această ocazie servește numai pentru a decide dacă sursa este oferită; ea nu este salvată și nu este preluată într-o observație sau într-un calcul. Dacă, atunci când este aleasă sursa „BaroWatch”, nu există o astfel de valoare, Noonstar folosește barometrul dispozitivului, iar în caz contrar valoarea fixă; de aceea, la alegerea „BaroWatch”, sistemul solicită permisiunea „Mișcare și fitness”, dacă nu ați luat încă o decizie în privința ei.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Scop:</strong> corecția de refracție a înălțimii instrumentale și calculul tablelor de corecții pe ecran și în PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Stocare:</strong> fiecare observație nouă preia ultima valoare măsurată, cu momentul măsurării și originea. Tablele de corecții calculează cu ultima valoare măsurată fără a o salva; exportate ca PDF, ele o conțin (3.8). Pe Mac nu există niciuna dintre cele două surse.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Temei juridic:</strong> § 25 alineatul (2) punctul 2 din TDDDG, articolul 6 alineatul (1) litera (b) din RGPD; aplicația citește senzorul numai cu permisiunea dumneavoastră „Mișcare și fitness”, iar valorile de la BaroWatch le preia numai dacă alegeți „BaroWatch” (a se vedea secțiunea 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Date de navigație: observații, serii de observații, puncte observate, jurnal de bord, voiaje</h3>
     <p data-quelle="85916c886e22">Ceea ce introduceți sau calculați în navigația astronomică este stocat de aplicația Noonstar într-o bază de date din containerul aplicației de pe dispozitiv (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Setări</h3>
     <p data-quelle="1bd94280520d">Setările precum unitățile, limba, aspectul, dimensiunea fontului, înălțimea ochiului, temperatura, presiunea atmosferică, sursa presiunii, eroarea instrumentală, afișarea hărții stelare și a straturilor hărții sunt stocate de aplicația Noonstar în setările aplicației de pe dispozitiv. La acestea se adaugă contoare tehnice care nu părăsesc dispozitivul: numărul de porniri ale aplicației (pentru momentul solicitării de evaluare, 4.3), momentul ultimei livrări de date de performanță de către Apple și numărul mesajelor de diagnostic conținute în aceasta (4.2), precum și starea de afișare a indicațiilor de utilizare.</p>
+    <p data-quelle="76452f253883">În plus, Noonstar salvează pe dispozitiv când a început perioada de probă și dacă versiunea completă a fost cumpărată.</p>
     <p data-quelle="c4703aa8c25e"><strong>Scop:</strong> aplicarea preferințelor dumneavoastră la fiecare pornire; contoarele stabilesc momentul solicitării de evaluare (4.3) sau apar în raportul de diagnostic (3.6), iar indicațiile de utilizare deja afișate nu se repetă.</p>
     <p data-quelle="725b0de52cfd"><strong>Temei juridic:</strong> § 25 alineatul (2) punctul 2 din TDDDG, articolul 6 alineatul (1) litera (b) din RGPD (a se vedea secțiunea 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Temei juridic:</strong> articolul 6 alineatul (1) litera (b) din RGPD, în subsidiar, litera (f) (a se vedea secțiunea 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 Export PDF</h3>
-    <p data-quelle="2b4a830da483">Aplicația Noonstar creează pe dispozitiv fișiere PDF: efemeridele paginii zilei sau ale întregului an, table de corecții, un formular necompletat pentru calculul manual și seria de observații din navigația astronomică. Seria de observații conține observațiile și pozițiile dumneavoastră; tablele de corecții conțin înălțimea ochiului, temperatura și presiunea atmosferică setate. Fișierul ajunge numai acolo unde îl trimiteți sau îl salvați prin Salvați, Partajați sau Tipăriți.</p>
+    <p data-quelle="2b1377e2aa9e">Aplicația Noonstar creează pe dispozitiv fișiere PDF: efemeridele paginii zilei sau ale întregului an, table de corecții, un formular necompletat pentru calculul manual și seria de observații din navigația astronomică. Seria de observații conține observațiile și pozițiile dumneavoastră; tablele de corecții conțin înălțimea ochiului și temperatura setate, precum și presiunea atmosferică cu care aplicația calculează în acel moment – în cazul sursei presiunii „Dispozitiv” sau „BaroWatch”, ultima valoare măsurată (3.2). Fișierul ajunge numai acolo unde îl trimiteți sau îl salvați prin Salvați, Partajați sau Tipăriți.</p>
     <p data-quelle="da8cfa94d916"><strong>Scop:</strong> tipărirea, salvarea sau transmiterea paginilor de almanah, a tablelor, a formularului și a seriei de observații.</p>
     <p data-quelle="725b0de52cfd"><strong>Temei juridic:</strong> § 25 alineatul (2) punctul 2 din TDDDG, articolul 6 alineatul (1) litera (b) din RGPD (a se vedea secțiunea 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Aplicația Noonstar este distribuită prin App Store. Achiziția, descărcarea și actualizările sunt gestionate de Apple. De la Apple primim numai statistici agregate, fără referire la persoane.</p>
+    <p data-quelle="bb4e972307c1">Perioada de probă și cumpărarea versiunii complete sunt gestionate de Apple prin App Store. Aplicația verifică acolo numai dacă acestea sunt valabile și de când. Nu primim date de plată.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Date privind blocările și performanța prin Apple</h3>
     <p data-quelle="39fe4d71db48">Dacă ați activat în configurările sistemului, la <em>Intimitate și securitate → Analiză și îmbunătățiri</em>, opțiunea „Partajați cu dezvoltatorii”, Apple ne pune la dispoziție rapoarte de blocare și date agregate privind performanța aplicației. Fără acest consimțământ nu primim nimic. Puteți retrage oricând consimțământul în același loc.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Temeiuri juridice</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Prelucrarea pe dispozitiv</strong> (3.1–3.4, 3.8 și crearea raportului de diagnostic din 3.6): Datele nu ajung la noi. Aplicația le stochează pe dispozitiv și le accesează, deoarece acest lucru este strict necesar pentru funcțiile pe care le utilizați în mod expres (§ 25 alineatul (2) punctul 2 din TDDDG); în măsura în care sunt prelucrate date cu caracter personal, acest lucru este necesar pentru utilizarea aplicației (articolul 6 alineatul (1) litera (b) din RGPD). Aplicația citește localizarea (3.1) și presiunea atmosferică (3.2) numai cu permisiunea dumneavoastră acordată în sistem.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Prelucrarea pe dispozitiv</strong> (3.1–3.4, 3.8 și crearea raportului de diagnostic din 3.6): Datele nu ajung la noi. Aplicația le stochează pe dispozitiv și le accesează, deoarece acest lucru este strict necesar pentru funcțiile pe care le utilizați în mod expres (§ 25 alineatul (2) punctul 2 din TDDDG); în măsura în care sunt prelucrate date cu caracter personal, acest lucru este necesar pentru utilizarea aplicației (articolul 6 alineatul (1) litera (b) din RGPD). Aplicația citește localizarea (3.1) și presiunea atmosferică a dispozitivului (3.2) numai cu permisiunea dumneavoastră acordată în sistem; valorile presiunii de la BaroWatch (3.2) le preia numai dacă alegeți această sursă, iar în rest le citește numai pentru a putea oferi sursa în Configurări.</li>
       <li data-quelle="d26fb62490eb"><strong>Cache de calcul</strong> (3.5): fără date cu caracter personal; stocare pe dispozitiv în temeiul § 25 alineatul (2) punctul 2 din TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Raportul de diagnostic și e-mailul de asistență la noi</strong> (3.6, 3.7): articolul 6 alineatul (1) litera (b) din RGPD (soluționarea solicitării dumneavoastră privind aplicația), în subsidiar, litera (f) (interesul legitim de a răspunde la solicitări și de a remedia erori).</li>
       <li data-quelle="69cfaadb579d"><strong>Date privind blocările și performanța prin Apple</strong> (4.2): consimțământul dumneavoastră acordat Apple, articolul 6 alineatul (1) litera (a) din RGPD.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Modificări</h2>
     <p data-quelle="c700f3601a28">Adaptăm prezenta politică de confidențialitate atunci când se modifică funcțiile aplicației sau cerințele legale. Versiunea actuală este disponibilă la această adresă, iar aplicația conține un link către ea.</p>
-    <p data-quelle="dd114de91dc4">Versiunea 1.4, la data de <time class="stand" datetime="2026-10-30">30 octombrie 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Versiunea 1.6, la data de <time class="stand" datetime="2026-12-23">23 decembrie 2026</time>.</p>
   </section>
 
   <footer>

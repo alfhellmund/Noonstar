@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Kebijakan Privasi</h1>
-    <p data-quelle="45c231448297">Noonstar — Versi 1.4, per <time class="stand" datetime="2026-10-30">30 Oktober 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — Versi 1.6, per <time class="stand" datetime="2026-12-23">23 Desember 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Bahasa lain</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Anda dapat mengubah atau mencabut izin kapan saja di pengaturan sistem pada <em>Privasi &amp; Keamanan → Layanan Lokasi → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Tekanan udara (barometer)</h3>
-    <p data-quelle="1fabc6fdbe9a">Jika Anda memilih “Perangkat” pada <em>Sumber tekanan</em> di Pengaturan, aplikasi Noonstar membaca tekanan udara dari barometer iPad atau iPhone. Untuk itu, sistem meminta izin “Gerakan &amp; Kebugaran”. Bawaannya adalah “Tetap”; dalam hal ini tidak ada sensor yang dibaca.</p>
-    <p data-quelle="a02b92488227"><strong>Tujuan:</strong> koreksi refraksi pada tinggi ukur.</p>
-    <p data-quelle="a256755665e1"><strong>Penyimpanan:</strong> setiap pengamatan baru mengambil nilai ukur terakhir beserta waktu pengukuran dan asalnya. Di Mac, fungsi ini tidak tersedia.</p>
-    <p data-quelle="0783b47a54e2"><strong>Dasar pemrosesan:</strong> § 25 ayat (2) angka 2 TDDDG, Pasal 6 ayat (1) huruf b GDPR; aplikasi hanya membaca sensor dengan izin “Gerakan &amp; Kebugaran” dari Anda (lihat bagian 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Tekanan udara (barometer, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Jika Anda memilih “Perangkat” pada <em>Sumber tekanan</em> di Pengaturan, aplikasi Noonstar membaca tekanan udara dari barometer iPad atau iPhone. Untuk itu, sistem meminta izin “Gerakan &amp; Kebugaran”. Bawaannya adalah “Tetap”; dalam hal ini aplikasi Noonstar tidak membaca sensor apa pun dan tidak mengambil nilai dari BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">Jika Anda memilih “BaroWatch”, aplikasi Noonstar mengambil ke dalam setiap pengamatan baru nilai ukur terbaru yang disimpan oleh aplikasi BaroWatch dari penyedia yang sama di perangkat ini. Untuk itu, kedua aplikasi berbagi satu area penyimpanan di perangkat (kontainer grup aplikasi); aplikasi Noonstar hanya membaca berkas berisi nilai tekanan di sana dan tidak menulis apa pun ke dalamnya. Untuk setiap nilai, berkas tersebut juga memuat waktu, sumber, dan – sejauh diketahui – ketinggian; dari data itu Noonstar hanya menggunakan tekanan, waktu, dan sumber. Agar “BaroWatch” hanya ditawarkan bila BaroWatch di perangkat ini memiliki nilai ukur dari 30 menit terakhir, aplikasi Noonstar membaca berkas ini juga saat sumber tekanan lain dipilih, selama Pengaturan ditampilkan. Nilai yang diperiksa dalam proses itu hanya digunakan untuk memutuskan apakah sumber tersebut ditawarkan; nilai itu tidak disimpan dan tidak diambil ke dalam pengamatan atau perhitungan. Jika sumber “BaroWatch” dipilih tetapi tidak ada nilai semacam itu, Noonstar menggunakan barometer perangkat, dan jika tidak bisa, nilai tetap; karena itu, saat memilih “BaroWatch”, sistem meminta izin “Gerakan &amp; Kebugaran” jika Anda belum memutuskannya.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Tujuan:</strong> koreksi refraksi pada tinggi ukur dan perhitungan daftar koreksi di layar serta dalam PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Penyimpanan:</strong> setiap pengamatan baru mengambil nilai ukur terakhir beserta waktu pengukuran dan asalnya. Daftar koreksi menghitung dengan nilai ukur terakhir tanpa menyimpannya; bila dikeluarkan sebagai PDF, daftar itu memuatnya (3.8). Di Mac, kedua sumber tersebut tidak tersedia.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Dasar pemrosesan:</strong> § 25 ayat (2) angka 2 TDDDG, Pasal 6 ayat (1) huruf b GDPR; aplikasi hanya membaca sensor dengan izin “Gerakan &amp; Kebugaran” dari Anda, dan hanya mengambil nilai dari BaroWatch jika Anda memilih “BaroWatch” (lihat bagian 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Data navigasi: pengamatan, rangkaian pengamatan, posisi sejati, buku log, pelayaran</h3>
     <p data-quelle="85916c886e22">Apa yang Anda masukkan atau hitung di navigasi astronomi disimpan oleh aplikasi Noonstar dalam basis data di kontainer aplikasi pada perangkat (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Pengaturan</h3>
     <p data-quelle="1bd94280520d">Pengaturan seperti satuan, bahasa, tampilan, ukuran huruf, tinggi mata, suhu, tekanan udara, sumber tekanan, kesalahan instrumen, serta tampilan peta bintang dan lapisan peta disimpan oleh aplikasi Noonstar di pengaturan aplikasi pada perangkat. Selain itu ada penghitung teknis yang tidak pernah keluar dari perangkat: jumlah aplikasi dibuka (untuk menentukan waktu permintaan penilaian, 4.3), waktu pengiriman data kinerja terakhir dari Apple dan jumlah pesan diagnostik di dalamnya (4.2), serta status tampilan petunjuk penggunaan.</p>
+    <p data-quelle="76452f253883">Selain itu, aplikasi Noonstar menyimpan di perangkat kapan masa uji coba dimulai dan apakah versi lengkap sudah dibeli.</p>
     <p data-quelle="c4703aa8c25e"><strong>Tujuan:</strong> menerapkan preferensi Anda setiap kali aplikasi dibuka; penghitung menentukan waktu permintaan penilaian (4.3) atau muncul dalam laporan diagnostik (3.6), dan petunjuk penggunaan yang sudah ditampilkan tidak diulang.</p>
     <p data-quelle="725b0de52cfd"><strong>Dasar pemrosesan:</strong> § 25 ayat (2) angka 2 TDDDG, Pasal 6 ayat (1) huruf b GDPR (lihat bagian 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Dasar pemrosesan:</strong> Pasal 6 ayat (1) huruf b GDPR, secara subsider huruf f (lihat bagian 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 Ekspor PDF</h3>
-    <p data-quelle="2b4a830da483">Aplikasi Noonstar membuat berkas PDF di perangkat: efemeris halaman harian atau satu tahun penuh, daftar koreksi, lembar kerja kosong untuk perhitungan manual, dan rangkaian pengamatan dari navigasi astronomi. Rangkaian pengamatan berisi pengamatan dan posisi Anda; daftar koreksi berisi tinggi mata, suhu, dan tekanan udara yang diatur. Berkas hanya dikirim ke tempat yang Anda tuju atau disimpan di tempat yang Anda pilih melalui Simpan, Bagikan, atau Cetak.</p>
+    <p data-quelle="2b1377e2aa9e">Aplikasi Noonstar membuat berkas PDF di perangkat: efemeris halaman harian atau satu tahun penuh, daftar koreksi, lembar kerja kosong untuk perhitungan manual, dan rangkaian pengamatan dari navigasi astronomi. Rangkaian pengamatan berisi pengamatan dan posisi Anda; daftar koreksi berisi tinggi mata dan suhu yang diatur serta tekanan udara yang sedang digunakan aplikasi untuk menghitung – dengan sumber tekanan “Perangkat” atau “BaroWatch”, yaitu nilai ukur terakhir (3.2). Berkas hanya dikirim ke tempat yang Anda tuju atau disimpan di tempat yang Anda pilih melalui Simpan, Bagikan, atau Cetak.</p>
     <p data-quelle="da8cfa94d916"><strong>Tujuan:</strong> mencetak, menyimpan, atau meneruskan halaman almanak, daftar, lembar kerja, dan rangkaian pengamatan.</p>
     <p data-quelle="725b0de52cfd"><strong>Dasar pemrosesan:</strong> § 25 ayat (2) angka 2 TDDDG, Pasal 6 ayat (1) huruf b GDPR (lihat bagian 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Aplikasi Noonstar didistribusikan melalui App Store. Pembelian, pengunduhan, dan pembaruan ditangani oleh Apple. Dari Apple kami hanya menerima statistik gabungan tanpa keterkaitan dengan orang.</p>
+    <p data-quelle="bb4e972307c1">Masa uji coba dan pembelian versi lengkap diproses oleh Apple melalui App Store. Aplikasi hanya menanyakan di sana apakah keduanya berlaku dan sejak kapan. Kami tidak menerima data pembayaran.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Data crash dan kinerja melalui Apple</h3>
     <p data-quelle="39fe4d71db48">Jika Anda telah menyalakan “Bagikan Dengan Pengembang App” di pengaturan sistem pada <em>Privasi &amp; Keamanan → Analisis &amp; Peningkatan</em>, Apple memberikan kepada kami laporan crash dan data kinerja gabungan dari aplikasi. Tanpa persetujuan ini kami tidak menerima apa pun. Anda dapat menarik kembali persetujuan tersebut di sana kapan saja.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Dasar pemrosesan</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Pemrosesan di perangkat</strong> (3.1–3.4, 3.8, dan pembuatan laporan diagnostik pada 3.6): Data tidak sampai kepada kami. Aplikasi menyimpan data di perangkat dan mengaksesnya karena hal itu mutlak diperlukan untuk fungsi yang Anda gunakan secara tegas (§ 25 ayat (2) angka 2 TDDDG); sejauh Data Pribadi diproses, hal itu diperlukan untuk penggunaan aplikasi (Pasal 6 ayat (1) huruf b GDPR). Aplikasi hanya membaca lokasi (3.1) dan tekanan udara (3.2) dengan izin Anda di sistem.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Pemrosesan di perangkat</strong> (3.1–3.4, 3.8, dan pembuatan laporan diagnostik pada 3.6): Data tidak sampai kepada kami. Aplikasi menyimpan data di perangkat dan mengaksesnya karena hal itu mutlak diperlukan untuk fungsi yang Anda gunakan secara tegas (§ 25 ayat (2) angka 2 TDDDG); sejauh Data Pribadi diproses, hal itu diperlukan untuk penggunaan aplikasi (Pasal 6 ayat (1) huruf b GDPR). Aplikasi hanya membaca lokasi (3.1) dan tekanan udara perangkat (3.2) dengan izin Anda di sistem; nilai tekanan dari BaroWatch (3.2) hanya diambil jika Anda memilih sumber ini, dan selain itu hanya dibaca agar aplikasi dapat menawarkan sumber tersebut di Pengaturan.</li>
       <li data-quelle="d26fb62490eb"><strong>Cache perhitungan</strong> (3.5): tidak ada Data Pribadi; penyimpanan di perangkat berdasarkan § 25 ayat (2) angka 2 TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Laporan diagnostik dan email dukungan pada kami</strong> (3.6, 3.7): Pasal 6 ayat (1) huruf b GDPR (penanganan permintaan Anda terkait aplikasi), secara subsider huruf f (kepentingan yang sah untuk menjawab permintaan dan memperbaiki kesalahan).</li>
       <li data-quelle="69cfaadb579d"><strong>Data crash dan kinerja melalui Apple</strong> (4.2): persetujuan yang Anda berikan kepada Apple, Pasal 6 ayat (1) huruf a GDPR.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Perubahan</h2>
     <p data-quelle="c700f3601a28">Kami menyesuaikan kebijakan privasi ini jika fungsi aplikasi atau persyaratan hukum berubah. Versi terbaru tersedia di alamat ini dan ditautkan di aplikasi.</p>
-    <p data-quelle="dd114de91dc4">Versi 1.4, per <time class="stand" datetime="2026-10-30">30 Oktober 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Versi 1.6, per <time class="stand" datetime="2026-12-23">23 Desember 2026</time>.</p>
   </section>
 
   <footer>

@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Privacybeleid</h1>
-    <p data-quelle="45c231448297">Noonstar — versie 1.4, bijgewerkt op <time class="stand" datetime="2026-10-30">30 oktober 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — versie 1.6, bijgewerkt op <time class="stand" datetime="2026-12-23">23 december 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Andere talen</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">U kunt de toestemming op elk moment in de systeeminstellingen wijzigen of intrekken onder <em>Privacy en beveiliging → Locatievoorzieningen → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Luchtdruk (barometer)</h3>
-    <p data-quelle="1fabc6fdbe9a">Kiest u in de instellingen onder <em>Bron luchtdruk</em> “Apparaat”, dan leest Noonstar de luchtdruk uit de barometer van de iPad of iPhone. Daarvoor vraagt het systeem om de toestemming “Beweging en conditie”. Standaard is “Vast” ingesteld; dan wordt er geen sensor gelezen.</p>
-    <p data-quelle="a02b92488227"><strong>Doel:</strong> refractiecorrectie van de sextanthoogte.</p>
-    <p data-quelle="a256755665e1"><strong>Opslag:</strong> elke nieuwe waarneming neemt de laatste meetwaarde over met meettijd en herkomst. Op de Mac bestaat deze functie niet.</p>
-    <p data-quelle="0783b47a54e2"><strong>Rechtsgrond:</strong> § 25, lid 2, punt 2, TDDDG, artikel 6, lid 1, punt b), AVG; de app leest de sensor alleen met uw toestemming “Beweging en conditie” (zie paragraaf 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Luchtdruk (barometer, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Kiest u in de instellingen onder <em>Bron luchtdruk</em> “Apparaat”, dan leest Noonstar de luchtdruk uit de barometer van de iPad of iPhone. Daarvoor vraagt het systeem om de toestemming “Beweging en conditie”. Standaard is “Vast” ingesteld; dan leest Noonstar geen sensor en neemt het geen waarden van BaroWatch over.</p>
+    <p data-quelle="15099c0ab3a0">Kiest u “BaroWatch”, dan neemt Noonstar in elke nieuwe waarneming de recentste meetwaarde over die de app BaroWatch van dezelfde aanbieder op dit apparaat heeft opgeslagen. Daarvoor delen beide apps een opslaggebied op het apparaat (App Group-container); Noonstar leest daar alleen het bestand met de drukwaarden en schrijft er niets in. Het bestand bevat bij elke waarde ook het tijdstip, de bron en – voor zover bekend – de hoogte; Noonstar gebruikt daarvan alleen druk, tijdstip en bron. Om “BaroWatch” alleen aan te bieden wanneer BaroWatch op dit apparaat een meetwaarde van de laatste 30 minuten heeft, leest Noonstar dit bestand ook bij een andere bron luchtdruk, zolang de instellingen worden weergegeven. De daarbij gecontroleerde waarde dient alleen om te beslissen of de bron wordt aangeboden; ze wordt niet opgeslagen en niet in een waarneming of berekening overgenomen. Is bij de gekozen bron “BaroWatch” geen dergelijke waarde beschikbaar, dan gebruikt Noonstar de barometer van het apparaat en anders de vaste waarde; daarom vraagt het systeem bij het kiezen van “BaroWatch” om de toestemming “Beweging en conditie”, als u daarover nog niet hebt beslist.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Doel:</strong> refractiecorrectie van de sextanthoogte en berekening van de correctietabellen op het scherm en in de PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Opslag:</strong> elke nieuwe waarneming neemt de laatste meetwaarde over met meettijd en herkomst. De correctietabellen rekenen met de laatste meetwaarde zonder deze op te slaan; als PDF uitgevoerd bevatten ze die (3.8). Op de Mac bestaan beide bronnen niet.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Rechtsgrond:</strong> § 25, lid 2, punt 2, TDDDG, artikel 6, lid 1, punt b), AVG; de app leest de sensor alleen met uw toestemming “Beweging en conditie”, en waarden van BaroWatch neemt ze alleen over wanneer u “BaroWatch” kiest (zie paragraaf 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Navigatiegegevens: waarnemingen, waarnemingsreeksen, waargenomen posities, logboek, reizen</h3>
     <p data-quelle="85916c886e22">Wat u in de astronavigatie invoert of berekent, slaat Noonstar op in een database in de app-container van het apparaat (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Instellingen</h3>
     <p data-quelle="1bd94280520d">Instellingen zoals eenheden, taal, weergave, lettergrootte, ooghoogte, temperatuur, luchtdruk, bron luchtdruk, instrumentfout en de weergave van sterrenkaart en kaartlagen slaat Noonstar op in de app-instellingen van het apparaat. Daarnaast zijn er technische tellers die het apparaat niet verlaten: het aantal app-starts (voor het tijdstip van het beoordelingsverzoek, 4.3), het tijdstip van de laatste levering van prestatiegegevens door Apple en het aantal daarin opgenomen diagnosemeldingen (4.2), en de weergavestatus van de bedieningstips.</p>
+    <p data-quelle="76452f253883">Bovendien slaat Noonstar op het apparaat op wanneer de proefperiode is begonnen en of de volledige versie is gekocht.</p>
     <p data-quelle="c4703aa8c25e"><strong>Doel:</strong> uw voorkeuren bij elke start toepassen; de tellers bepalen het tijdstip van het beoordelingsverzoek (4.3) of verschijnen in het diagnoserapport (3.6), en bedieningstips die al getoond zijn, worden niet herhaald.</p>
     <p data-quelle="725b0de52cfd"><strong>Rechtsgrond:</strong> § 25, lid 2, punt 2, TDDDG, artikel 6, lid 1, punt b), AVG (zie paragraaf 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Rechtsgrond:</strong> artikel 6, lid 1, punt b), AVG, subsidiair punt f) (zie paragraaf 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF-export</h3>
-    <p data-quelle="2b4a830da483">Noonstar maakt op het apparaat PDF-bestanden aan: de efemeriden van de dagpagina of van het hele jaar, correctietabellen, een leeg werkblad voor de berekening met de hand en de waarnemingsreeks uit de astronavigatie. De waarnemingsreeks bevat uw waarnemingen en posities; de correctietabellen bevatten de ingestelde ooghoogte, temperatuur en de luchtdruk. Het bestand gaat alleen daarheen waar u het via Bewaar, Deel of Druk af naartoe stuurt of neerlegt.</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar maakt op het apparaat PDF-bestanden aan: de efemeriden van de dagpagina of van het hele jaar, correctietabellen, een leeg werkblad voor de berekening met de hand en de waarnemingsreeks uit de astronavigatie. De waarnemingsreeks bevat uw waarnemingen en posities; de correctietabellen bevatten de ingestelde ooghoogte en temperatuur en de luchtdruk waarmee de app op dat moment rekent – bij de bron luchtdruk “Apparaat” of “BaroWatch” de laatste meetwaarde (3.2). Het bestand gaat alleen daarheen waar u het via Bewaar, Deel of Druk af naartoe stuurt of neerlegt.</p>
     <p data-quelle="da8cfa94d916"><strong>Doel:</strong> almanakpagina’s, tabellen, werkblad en waarnemingsreeks afdrukken, bewaren of doorgeven.</p>
     <p data-quelle="725b0de52cfd"><strong>Rechtsgrond:</strong> § 25, lid 2, punt 2, TDDDG, artikel 6, lid 1, punt b), AVG (zie paragraaf 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Noonstar wordt via de App Store verspreid. Aankoop, download en updates handelt Apple af. Wij ontvangen van Apple alleen samengevatte statistieken zonder persoonsgegevens.</p>
+    <p data-quelle="bb4e972307c1">De proefperiode en de aankoop van de volledige versie handelt Apple af via de App Store. De app vraagt daar alleen op of en sinds wanneer ze gelden. Betaalgegevens ontvangen wij niet.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Crash- en prestatiegegevens via Apple</h3>
     <p data-quelle="39fe4d71db48">Hebt u in de systeeminstellingen onder <em>Privacy en beveiliging → Analyse en verbeteringen</em> “Deel met appontwikkelaars” ingeschakeld, dan stelt Apple ons crashrapporten en samengevatte prestatiegegevens van de app ter beschikking. Zonder deze toestemming ontvangen wij niets. U kunt de toestemming daar op elk moment intrekken.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Rechtsgronden</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Verwerking op het apparaat</strong> (3.1–3.4, 3.8 en het aanmaken van het diagnoserapport in 3.6): de gegevens bereiken ons niet. De app slaat ze op het apparaat op en heeft er toegang toe, omdat dat voor de door u uitdrukkelijk gebruikte functies strikt noodzakelijk is (§ 25, lid 2, punt 2, TDDDG); voor zover persoonsgegevens worden verwerkt, is dat noodzakelijk voor het gebruik van de app (artikel 6, lid 1, punt b), AVG). De locatie (3.1) en de luchtdruk (3.2) leest de app alleen met uw toestemming in het systeem.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Verwerking op het apparaat</strong> (3.1–3.4, 3.8 en het aanmaken van het diagnoserapport in 3.6): de gegevens bereiken ons niet. De app slaat ze op het apparaat op en heeft er toegang toe, omdat dat voor de door u uitdrukkelijk gebruikte functies strikt noodzakelijk is (§ 25, lid 2, punt 2, TDDDG); voor zover persoonsgegevens worden verwerkt, is dat noodzakelijk voor het gebruik van de app (artikel 6, lid 1, punt b), AVG). De locatie (3.1) en de luchtdruk van het apparaat (3.2) leest de app alleen met uw toestemming in het systeem; drukwaarden van BaroWatch (3.2) neemt ze alleen over wanneer u deze bron kiest, en leest ze anders alleen om de bron in de instellingen te kunnen aanbieden.</li>
       <li data-quelle="d26fb62490eb"><strong>Rekencache</strong> (3.5): geen persoonsgegevens; opslag op het apparaat op grond van § 25, lid 2, punt 2, TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Diagnoserapport en supportmail bij ons</strong> (3.6, 3.7): artikel 6, lid 1, punt b), AVG (behandeling van uw verzoek over de app), subsidiair punt f) (gerechtvaardigd belang om verzoeken te beantwoorden en fouten te verhelpen).</li>
       <li data-quelle="69cfaadb579d"><strong>Crash- en prestatiegegevens via Apple</strong> (4.2): uw toestemming jegens Apple, artikel 6, lid 1, punt a), AVG.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Wijzigingen</h2>
     <p data-quelle="c700f3601a28">Wij passen dit privacybeleid aan wanneer functies van de app of wettelijke vereisten veranderen. De actuele versie staat op dit adres en is in de app gelinkt.</p>
-    <p data-quelle="dd114de91dc4">Versie 1.4, bijgewerkt op <time class="stand" datetime="2026-10-30">30 oktober 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Versie 1.6, bijgewerkt op <time class="stand" datetime="2026-12-23">23 december 2026</time>.</p>
   </section>
 
   <footer>

@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Chính sách quyền riêng tư</h1>
-    <p data-quelle="45c231448297">Noonstar — Phiên bản 1.4, cập nhật: <time class="stand" datetime="2026-10-30">ngày 30 tháng 10, 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — Phiên bản 1.6, cập nhật: <time class="stand" datetime="2026-12-23">ngày 23 tháng 12, 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Ngôn ngữ khác</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Bạn có thể thay đổi hoặc thu hồi quyền bất cứ lúc nào trong phần cài đặt hệ thống tại <em>Quyền riêng tư &amp; Bảo mật → Dịch vụ định vị → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Áp suất không khí (khí áp kế)</h3>
-    <p data-quelle="1fabc6fdbe9a">Nếu bạn chọn “Thiết bị” tại <em>Nguồn áp suất</em> trong Cài đặt của ứng dụng, Noonstar sẽ đọc áp suất không khí từ khí áp kế của iPad hoặc iPhone. Khi đó, hệ thống sẽ hỏi quyền “Di chuyển &amp; thể chất”. Mặc định là “Cố định”; khi đó không có cảm biến nào được đọc.</p>
-    <p data-quelle="a02b92488227"><strong>Mục đích:</strong> hiệu chỉnh khúc xạ cho độ cao sextant.</p>
-    <p data-quelle="a256755665e1"><strong>Lưu trữ:</strong> mỗi quan trắc mới lấy giá trị đo gần nhất cùng thời điểm đo và nguồn gốc. Trên Mac không có chức năng này.</p>
-    <p data-quelle="0783b47a54e2"><strong>Cơ sở pháp lý:</strong> điểm 2 khoản 2 § 25 TDDDG, điểm b khoản 1 Điều 6 GDPR; ứng dụng chỉ đọc cảm biến khi bạn cấp quyền “Di chuyển &amp; thể chất” (xem mục 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Áp suất không khí (khí áp kế, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Nếu bạn chọn “Thiết bị” tại <em>Nguồn áp suất</em> trong Cài đặt của ứng dụng, Noonstar sẽ đọc áp suất không khí từ khí áp kế của iPad hoặc iPhone. Khi đó, hệ thống sẽ hỏi quyền “Di chuyển &amp; thể chất”. Mặc định là “Cố định”; khi đó Noonstar không đọc cảm biến nào và không lấy giá trị nào từ BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">Nếu bạn chọn “BaroWatch”, Noonstar sẽ đưa vào mỗi quan trắc mới giá trị đo gần nhất mà ứng dụng BaroWatch của cùng nhà cung cấp đã lưu trên thiết bị này. Để làm việc đó, hai ứng dụng dùng chung một vùng lưu trữ trên thiết bị (vùng chứa App Group); Noonstar chỉ đọc tệp chứa các giá trị áp suất ở đó và không ghi gì vào tệp. Với mỗi giá trị, tệp còn chứa thời điểm, nguồn và – nếu biết – độ cao; Noonstar chỉ sử dụng áp suất, thời điểm và nguồn. Để chỉ đưa ra lựa chọn “BaroWatch” khi BaroWatch có giá trị đo trong 30 phút gần nhất trên thiết bị này, Noonstar đọc tệp này cả khi đang chọn nguồn áp suất khác, trong thời gian Cài đặt được hiển thị. Giá trị được kiểm tra khi đó chỉ dùng để quyết định có đưa ra nguồn này hay không; nó không được lưu và không được đưa vào quan trắc hay phép tính nào. Nếu đang chọn nguồn “BaroWatch” mà không có giá trị như vậy, Noonstar dùng khí áp kế của thiết bị, nếu không thì dùng giá trị cố định; vì thế, khi bạn chọn “BaroWatch”, hệ thống sẽ hỏi quyền “Di chuyển &amp; thể chất” nếu bạn chưa quyết định về quyền này.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Mục đích:</strong> hiệu chỉnh khúc xạ cho độ cao sextant và tính bảng hiệu chỉnh trên màn hình và trong PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Lưu trữ:</strong> mỗi quan trắc mới lấy giá trị đo gần nhất cùng thời điểm đo và nguồn gốc. Bảng hiệu chỉnh tính bằng giá trị đo gần nhất mà không lưu giá trị đó; khi xuất ra PDF, bảng có chứa giá trị này (3.8). Trên Mac không có cả hai nguồn.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Cơ sở pháp lý:</strong> điểm 2 khoản 2 § 25 TDDDG, điểm b khoản 1 Điều 6 GDPR; ứng dụng chỉ đọc cảm biến khi bạn cấp quyền “Di chuyển &amp; thể chất”, và chỉ lấy giá trị từ BaroWatch khi bạn chọn “BaroWatch” (xem mục 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Dữ liệu hàng hải: quan trắc, lượt quan trắc, vị trí xác định, nhật ký hàng hải, chuyến đi</h3>
     <p data-quelle="85916c886e22">Những gì bạn nhập hoặc tính toán trong thiên văn hàng hải được Noonstar lưu trong một cơ sở dữ liệu nằm trong vùng chứa của ứng dụng trên thiết bị (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Cài đặt</h3>
     <p data-quelle="1bd94280520d">Các cài đặt như đơn vị, ngôn ngữ, giao diện, cỡ chữ, độ cao mắt, nhiệt độ, áp suất không khí, nguồn áp suất, sai số dụng cụ, hiển thị bản đồ sao và các lớp hải đồ được Noonstar lưu trong phần cài đặt của ứng dụng trên thiết bị. Ngoài ra còn có các bộ đếm kỹ thuật không bao giờ rời khỏi thiết bị: số lần mở ứng dụng (để xác định thời điểm đề nghị đánh giá, 4.3), thời điểm Apple gửi dữ liệu hiệu năng gần nhất và số thông báo chẩn đoán trong đó (4.2), cùng trạng thái hiển thị của các gợi ý sử dụng.</p>
+    <p data-quelle="76452f253883">Ngoài ra, Noonstar lưu trên thiết bị thời điểm bắt đầu dùng thử và việc phiên bản đầy đủ đã được mua hay chưa.</p>
     <p data-quelle="c4703aa8c25e"><strong>Mục đích:</strong> áp dụng các tùy chọn của bạn mỗi lần mở ứng dụng; các bộ đếm xác định thời điểm đề nghị đánh giá (4.3) hoặc xuất hiện trong báo cáo chẩn đoán (3.6), và các gợi ý sử dụng đã hiển thị sẽ không lặp lại.</p>
     <p data-quelle="725b0de52cfd"><strong>Cơ sở pháp lý:</strong> điểm 2 khoản 2 § 25 TDDDG, điểm b khoản 1 Điều 6 GDPR (xem mục 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Cơ sở pháp lý:</strong> điểm b khoản 1 Điều 6 GDPR, dự phòng theo điểm f (xem mục 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 Xuất PDF</h3>
-    <p data-quelle="2b4a830da483">Noonstar tạo các tệp PDF trên thiết bị: lịch thiên văn của trang theo ngày hoặc của cả năm, bảng hiệu chỉnh, phiếu tính trống để tính bằng tay và lượt quan trắc từ thiên văn hàng hải. Lượt quan trắc chứa các quan trắc và vị trí của bạn; bảng hiệu chỉnh chứa độ cao mắt, nhiệt độ và áp suất không khí đã đặt. Tệp chỉ đến nơi bạn gửi hoặc lưu thông qua Lưu, Chia sẻ hoặc In.</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar tạo các tệp PDF trên thiết bị: lịch thiên văn của trang theo ngày hoặc của cả năm, bảng hiệu chỉnh, phiếu tính trống để tính bằng tay và lượt quan trắc từ thiên văn hàng hải. Lượt quan trắc chứa các quan trắc và vị trí của bạn; bảng hiệu chỉnh chứa độ cao mắt và nhiệt độ đã đặt, cùng áp suất không khí mà ứng dụng đang dùng để tính tại thời điểm đó – khi nguồn áp suất là “Thiết bị” hoặc “BaroWatch” thì là giá trị đo gần nhất (3.2). Tệp chỉ đến nơi bạn gửi hoặc lưu thông qua Lưu, Chia sẻ hoặc In.</p>
     <p data-quelle="da8cfa94d916"><strong>Mục đích:</strong> in, lưu hoặc chuyển đi các trang lịch thiên văn, bảng, phiếu tính và lượt quan trắc.</p>
     <p data-quelle="725b0de52cfd"><strong>Cơ sở pháp lý:</strong> điểm 2 khoản 2 § 25 TDDDG, điểm b khoản 1 Điều 6 GDPR (xem mục 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Noonstar được phân phối qua App Store. Apple xử lý việc mua, tải về và cập nhật. Chúng tôi chỉ nhận được từ Apple các số liệu thống kê tổng hợp, không liên quan đến cá nhân.</p>
+    <p data-quelle="bb4e972307c1">Việc dùng thử và mua phiên bản đầy đủ do Apple xử lý qua App Store. Ứng dụng chỉ hỏi App Store xem chúng có hiệu lực hay không và từ khi nào. Chúng tôi không nhận dữ liệu thanh toán.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Dữ liệu sự cố và hiệu năng qua Apple</h3>
     <p data-quelle="39fe4d71db48">Nếu bạn đã bật “Chia sẻ với nhà phát triển” trong phần cài đặt hệ thống tại <em>Quyền riêng tư &amp; Bảo mật → Phân tích &amp; Cải tiến</em>, Apple sẽ cung cấp cho chúng tôi báo cáo sự cố và dữ liệu hiệu năng tổng hợp của ứng dụng. Nếu không có sự đồng ý này, chúng tôi không nhận được gì. Bạn có thể rút lại sự đồng ý tại đó bất cứ lúc nào.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Cơ sở pháp lý</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Xử lý trên thiết bị</strong> (3.1–3.4, 3.8 và việc tạo báo cáo chẩn đoán trong 3.6): Dữ liệu không đến được chúng tôi. Ứng dụng lưu trữ và truy cập dữ liệu trên thiết bị vì điều đó thực sự cần thiết cho các chức năng mà bạn sử dụng một cách rõ ràng (điểm 2 khoản 2 § 25 TDDDG); trong chừng mực dữ liệu cá nhân được xử lý, việc đó là cần thiết để sử dụng ứng dụng (điểm b khoản 1 Điều 6 GDPR). Ứng dụng chỉ đọc vị trí (3.1) và áp suất không khí (3.2) khi bạn đã cấp quyền trong hệ thống.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Xử lý trên thiết bị</strong> (3.1–3.4, 3.8 và việc tạo báo cáo chẩn đoán trong 3.6): Dữ liệu không đến được chúng tôi. Ứng dụng lưu trữ và truy cập dữ liệu trên thiết bị vì điều đó thực sự cần thiết cho các chức năng mà bạn sử dụng một cách rõ ràng (điểm 2 khoản 2 § 25 TDDDG); trong chừng mực dữ liệu cá nhân được xử lý, việc đó là cần thiết để sử dụng ứng dụng (điểm b khoản 1 Điều 6 GDPR). Ứng dụng chỉ đọc vị trí (3.1) và áp suất không khí của thiết bị (3.2) khi bạn đã cấp quyền trong hệ thống; giá trị áp suất từ BaroWatch (3.2) chỉ được lấy khi bạn chọn nguồn này, còn lại ứng dụng chỉ đọc chúng để có thể đưa ra nguồn này trong Cài đặt.</li>
       <li data-quelle="d26fb62490eb"><strong>Bộ nhớ đệm tính toán</strong> (3.5): không có dữ liệu cá nhân; lưu trên thiết bị theo điểm 2 khoản 2 § 25 TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Báo cáo chẩn đoán và email hỗ trợ tại phía chúng tôi</strong> (3.6, 3.7): điểm b khoản 1 Điều 6 GDPR (xử lý yêu cầu của bạn về ứng dụng), dự phòng theo điểm f (lợi ích hợp pháp trong việc trả lời yêu cầu và khắc phục lỗi).</li>
       <li data-quelle="69cfaadb579d"><strong>Dữ liệu sự cố và hiệu năng qua Apple</strong> (4.2): sự đồng ý của bạn đối với Apple, điểm a khoản 1 Điều 6 GDPR.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Thay đổi</h2>
     <p data-quelle="c700f3601a28">Chúng tôi điều chỉnh chính sách quyền riêng tư này khi các chức năng của ứng dụng hoặc các yêu cầu pháp lý thay đổi. Phiên bản hiện hành có tại địa chỉ này và được liên kết trong ứng dụng.</p>
-    <p data-quelle="dd114de91dc4">Phiên bản 1.4, cập nhật: <time class="stand" datetime="2026-10-30">ngày 30 tháng 10, 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Phiên bản 1.6, cập nhật: <time class="stand" datetime="2026-12-23">ngày 23 tháng 12, 2026</time>.</p>
   </section>
 
   <footer>

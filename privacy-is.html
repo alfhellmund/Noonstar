@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Persónuverndarstefna</h1>
-    <p data-quelle="45c231448297">Noonstar — Útgáfa 1.4, uppfært <time class="stand" datetime="2026-10-30">30. október 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — Útgáfa 1.6, uppfært <time class="stand" datetime="2026-12-23">23. desember 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Önnur tungumál</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Þú getur breytt heimildinni eða afturkallað hana hvenær sem er í kerfisstillingum undir <em>Privacy &amp; Security → Location Services → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Loftþrýstingur (loftvog)</h3>
-    <p data-quelle="1fabc6fdbe9a">Ef þú velur „Tæki“ undir <em>Uppspretta þrýstings</em> í stillingunum les Noonstar loftþrýstinginn af loftvog iPad eða iPhone. Til þess biður kerfið um heimildina „Motion &amp; Fitness“. Sjálfgefið er „Fast“ valið; þá er enginn skynjari lesinn.</p>
-    <p data-quelle="a02b92488227"><strong>Tilgangur vinnslu:</strong> ljósbrotsleiðrétting sextantshæðarinnar.</p>
-    <p data-quelle="a256755665e1"><strong>Varðveisla:</strong> Hver ný mæling tekur upp nýjasta mæligildið ásamt mælitíma og uppruna. Á Mac er þessi eiginleiki ekki til.</p>
-    <p data-quelle="0783b47a54e2"><strong>Lagagrundvöllur vinnslu:</strong> 2. tölul. 2. mgr. 25. gr. TDDDG, b-liður 1. mgr. 6. gr. pvrg.; forritið les skynjarann aðeins með heimild þinni „Motion &amp; Fitness“ (sjá kafla 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Loftþrýstingur (loftvog, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Ef þú velur „Tæki“ undir <em>Uppspretta þrýstings</em> í stillingunum les Noonstar loftþrýstinginn af loftvog iPad eða iPhone. Til þess biður kerfið um heimildina „Motion &amp; Fitness“. Sjálfgefið er „Fast“ valið; þá les Noonstar engan skynjara og tekur engin gildi upp úr BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">Ef þú velur „BaroWatch“ tekur Noonstar upp í hverja nýja mælingu nýjasta mæligildið sem forritið BaroWatch frá sama þjónustuveitanda hefur vistað á þessu tæki. Til þess deila bæði forritin geymslusvæði á tækinu (gámur forritahóps); Noonstar les þar aðeins skrána með þrýstingsgildunum og skrifar ekkert í hana. Skráin inniheldur fyrir hvert gildi einnig tímasetningu, uppruna og – að því marki sem hún er þekkt – hæðina; Noonstar notar af þessu aðeins þrýsting, tímasetningu og uppruna. Til þess að bjóða „BaroWatch“ aðeins þegar BaroWatch hefur á þessu tæki mæligildi frá síðustu 30 mínútum les Noonstar þessa skrá einnig þegar önnur uppspretta þrýstings er valin, meðan stillingarnar eru sýndar. Gildið sem þá er athugað er aðeins notað til að ákveða hvort uppsprettan er boðin; það er hvorki vistað né tekið upp í mælingu eða útreikning. Liggi ekkert slíkt gildi fyrir þegar uppsprettan „BaroWatch“ er valin notar Noonstar loftvog tækisins og annars fasta gildið; þess vegna biður kerfið um heimildina „Motion &amp; Fitness“ þegar þú velur „BaroWatch“, hafir þú ekki enn tekið afstöðu til hennar.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Tilgangur vinnslu:</strong> ljósbrotsleiðrétting sextantshæðarinnar og útreikningur leiðréttingartaflnanna á skjánum og í PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Varðveisla:</strong> Hver ný mæling tekur upp nýjasta mæligildið ásamt mælitíma og uppruna. Leiðréttingartöflurnar reikna með nýjasta mæligildinu án þess að vista það; þegar þær eru gefnar út sem PDF innihalda þær það (3.8). Á Mac er hvorug uppsprettan til.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Lagagrundvöllur vinnslu:</strong> 2. tölul. 2. mgr. 25. gr. TDDDG, b-liður 1. mgr. 6. gr. pvrg.; forritið les skynjarann aðeins með heimild þinni „Motion &amp; Fitness“ og tekur aðeins upp gildi úr BaroWatch ef þú velur „BaroWatch“ (sjá kafla 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Siglingagögn: mælingar, mælingalotur, athugaðir staðir, leiðarbók, sjóferðir</h3>
     <p data-quelle="85916c886e22">Það sem þú færir inn eða reiknar í stjarnsiglingum vistar Noonstar í gagnagrunni í geymslu forritsins á tækinu (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Stillingar</h3>
     <p data-quelle="1bd94280520d">Stillingar á borð við einingar, tungumál, útlit, leturstærð, augnhæð, hitastig, loftþrýsting, uppsprettu þrýstings, tækisskekkju og birtingu stjörnukorts og kortalaga vistar Noonstar í stillingum forritsins á tækinu. Við bætast tæknilegir teljarar sem fara ekki úr tækinu: fjöldi ræsinga forritsins (til að tímasetja beiðni um einkunn, 4.3), tími síðustu afhendingar Apple á afkastagögnum og fjöldi greiningarskilaboða í henni (4.2), auk birtingarstöðu notkunarábendinganna.</p>
+    <p data-quelle="76452f253883">Auk þess vistar Noonstar á tækinu hvenær prufutímabilið hófst og hvort fulla útgáfan hefur verið keypt.</p>
     <p data-quelle="c4703aa8c25e"><strong>Tilgangur vinnslu:</strong> að beita forstillingum þínum við hverja ræsingu; teljararnir ákvarða tímasetningu beiðninnar um einkunn (4.3) eða birtast í greiningarskýrslunni (3.6), og notkunarábendingar sem þegar hafa birst eru ekki endurteknar.</p>
     <p data-quelle="725b0de52cfd"><strong>Lagagrundvöllur vinnslu:</strong> 2. tölul. 2. mgr. 25. gr. TDDDG, b-liður 1. mgr. 6. gr. pvrg. (sjá kafla 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Lagagrundvöllur vinnslu:</strong> b-liður 1. mgr. 6. gr. pvrg., til vara f-liður (sjá kafla 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF-útflutningur</h3>
-    <p data-quelle="2b4a830da483">Noonstar býr til PDF-skrár á tækinu: stjörnuhnitatöflur dagsíðunnar eða alls ársins, leiðréttingartöflur, autt eyðublað fyrir handreikning og mælingalotuna úr stjarnsiglingum. Mælingalotan inniheldur mælingar þínar og staði; leiðréttingartöflurnar innihalda stillta augnhæð, hitastig og loftþrýsting. Skráin fer aðeins þangað sem þú sendir hana eða vistar með Vista, Deila eða Prenta.</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar býr til PDF-skrár á tækinu: stjörnuhnitatöflur dagsíðunnar eða alls ársins, leiðréttingartöflur, autt eyðublað fyrir handreikning og mælingalotuna úr stjarnsiglingum. Mælingalotan inniheldur mælingar þínar og staði; leiðréttingartöflurnar innihalda stillta augnhæð og hitastig ásamt þeim loftþrýstingi sem forritið reiknar með á þeirri stundu – þegar uppspretta þrýstings er „Tæki“ eða „BaroWatch“ er það nýjasta mæligildið (3.2). Skráin fer aðeins þangað sem þú sendir hana eða vistar með Vista, Deila eða Prenta.</p>
     <p data-quelle="da8cfa94d916"><strong>Tilgangur vinnslu:</strong> að prenta, vista eða senda áfram almanakssíður, töflur, eyðublað og mælingalotu.</p>
     <p data-quelle="725b0de52cfd"><strong>Lagagrundvöllur vinnslu:</strong> 2. tölul. 2. mgr. 25. gr. TDDDG, b-liður 1. mgr. 6. gr. pvrg. (sjá kafla 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Forritinu Noonstar er dreift í gegnum App Store. Apple annast kaup, niðurhal og uppfærslur. Við fáum aðeins samantekna tölfræði frá Apple sem ekki er persónugreinanleg.</p>
+    <p data-quelle="bb4e972307c1">Apple annast prufutímabilið og kaupin á fullu útgáfunni í gegnum App Store. Forritið spyr þar aðeins hvort þau séu í gildi og frá hvaða tíma. Við fáum engin greiðslugögn.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Hrun- og afkastagögn í gegnum Apple</h3>
     <p data-quelle="39fe4d71db48">Ef þú hefur kveikt á „Share With App Developers“ í kerfisstillingum undir <em>Privacy &amp; Security → Analytics &amp; Improvements</em> lætur Apple okkur í té hrunskýrslur og samantekin afkastagögn forritsins. Án þessa samþykkis fáum við ekkert. Þú getur afturkallað samþykkið þar hvenær sem er.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Lagagrundvöllur vinnslu</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Vinnsla á tækinu</strong> (3.1–3.4, 3.8 og gerð greiningarskýrslunnar í 3.6): Gögnin berast ekki til okkar. Forritið vistar þau á tækinu og opnar þau vegna þess að það er bráðnauðsynlegt fyrir þá eiginleika sem þú notar sérstaklega (2. tölul. 2. mgr. 25. gr. TDDDG); að því marki sem persónuupplýsingar eru unnar er það nauðsynlegt til að nota forritið (b-liður 1. mgr. 6. gr. pvrg.). Staðsetningu (3.1) og loftþrýsting (3.2) les forritið aðeins með heimild þinni í kerfinu.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Vinnsla á tækinu</strong> (3.1–3.4, 3.8 og gerð greiningarskýrslunnar í 3.6): Gögnin berast ekki til okkar. Forritið vistar þau á tækinu og opnar þau vegna þess að það er bráðnauðsynlegt fyrir þá eiginleika sem þú notar sérstaklega (2. tölul. 2. mgr. 25. gr. TDDDG); að því marki sem persónuupplýsingar eru unnar er það nauðsynlegt til að nota forritið (b-liður 1. mgr. 6. gr. pvrg.). Staðsetningu (3.1) og loftþrýsting tækisins (3.2) les forritið aðeins með heimild þinni í kerfinu; þrýstingsgildi úr BaroWatch (3.2) tekur það aðeins upp ef þú velur þessa uppsprettu og les þau annars aðeins til að geta boðið uppsprettuna í stillingunum.</li>
       <li data-quelle="d26fb62490eb"><strong>Reikniskyndiminni</strong> (3.5): engar persónuupplýsingar; vistun á tækinu samkvæmt 2. tölul. 2. mgr. 25. gr. TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Greiningarskýrsla og tölvupóstur til aðstoðar hjá okkur</strong> (3.6, 3.7): b-liður 1. mgr. 6. gr. pvrg. (afgreiðsla fyrirspurnar þinnar um forritið), til vara f-liður (lögmætir hagsmunir af því að svara fyrirspurnum og lagfæra villur).</li>
       <li data-quelle="69cfaadb579d"><strong>Hrun- og afkastagögn í gegnum Apple</strong> (4.2): samþykki þitt gagnvart Apple, a-liður 1. mgr. 6. gr. pvrg.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Breytingar</h2>
     <p data-quelle="c700f3601a28">Við uppfærum þessa persónuverndarstefnu þegar eiginleikar forritsins eða lagakröfur breytast. Gildandi útgáfa er á þessari slóð og tengill á hana er í forritinu.</p>
-    <p data-quelle="dd114de91dc4">Útgáfa 1.4, uppfært <time class="stand" datetime="2026-10-30">30. október 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Útgáfa 1.6, uppfært <time class="stand" datetime="2026-12-23">23. desember 2026</time>.</p>
   </section>
 
   <footer>

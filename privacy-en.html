@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Privacy Policy</h1>
-    <p data-quelle="45c231448297">Noonstar — Version 1.4, as of <time class="stand" datetime="2026-10-30">30 October 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — Version 1.6, as of <time class="stand" datetime="2026-12-23">23 December 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Other languages</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">You can change or revoke permission at any time in system settings under <em>Privacy &amp; Security → Location Services → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Air pressure (barometer)</h3>
-    <p data-quelle="1fabc6fdbe9a">If you choose “Device” under <em>Pressure Source</em> in Settings, Noonstar reads the air pressure from the barometer of your iPad or iPhone. The system then asks for “Motion &amp; Fitness” access. The default is “Fixed”; then no sensor is read.</p>
-    <p data-quelle="a02b92488227"><strong>Purpose:</strong> refraction correction of the sextant altitude.</p>
-    <p data-quelle="a256755665e1"><strong>Storage:</strong> each new sight takes the latest reading with its time and origin. This feature does not exist on the Mac.</p>
-    <p data-quelle="0783b47a54e2"><strong>Legal basis:</strong> Section 25 (2) No. 2 TDDDG, Art. 6 (1) (b) GDPR; the app reads the sensor only with your “Motion &amp; Fitness” permission (see section 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Air pressure (barometer, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">If you choose “Device” under <em>Pressure Source</em> in Settings, Noonstar reads the air pressure from the barometer of your iPad or iPhone. The system then asks for “Motion &amp; Fitness” access. The default is “Fixed”; then Noonstar reads no sensor and takes no values from BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">If you choose “BaroWatch”, Noonstar takes into each new sight the latest reading that the BaroWatch app from the same provider has stored on this device. For this, both apps share a storage area on the device (App Group container); Noonstar only reads the file with the pressure values there and writes nothing into it. For each value the file also contains the time, the source and – where known – the altitude; Noonstar uses only the pressure, time and source. In order to offer “BaroWatch” only when BaroWatch has a reading from the last 30 minutes on this device, Noonstar also reads this file when another pressure source is selected, for as long as the settings are displayed. The value checked in the process serves only to decide whether the source is offered; it is neither stored nor taken into a sight or calculation. If no such value is available while the “BaroWatch” source is selected, Noonstar uses the device’s barometer and otherwise the fixed value; therefore, when you select “BaroWatch”, the system asks for “Motion &amp; Fitness” access if you have not yet decided on it.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Purpose:</strong> refraction correction of the sextant altitude and calculation of the correction tables on screen and in the PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Storage:</strong> each new sight takes the latest reading with its time and origin. The correction tables calculate with the latest reading without storing it; when output as a PDF, they contain it (3.8). Neither source exists on the Mac.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Legal basis:</strong> Section 25 (2) No. 2 TDDDG, Art. 6 (1) (b) GDPR; the app reads the sensor only with your “Motion &amp; Fitness” permission, and it takes values from BaroWatch only if you choose “BaroWatch” (see section 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Navigation data: sights, rounds of sights, observed positions, logbook, voyages</h3>
     <p data-quelle="85916c886e22">What you enter or compute in celestial navigation is stored in a database in the app's container on the device (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Settings</h3>
     <p data-quelle="1bd94280520d">Settings such as units, language, appearance, font size, height of eye, temperature, air pressure, pressure source, instrument error, star chart and chart layer display are stored in the app's settings on the device. In addition there are technical counters that never leave the device: the number of app launches (to time the rating request, 4.3), the time of Apple's last performance data delivery and the number of diagnostic messages in it (4.2), and the display state of the in-app tips.</p>
+    <p data-quelle="76452f253883">In addition, Noonstar stores on the device when the trial began and whether the full version has been purchased.</p>
     <p data-quelle="c4703aa8c25e"><strong>Purpose:</strong> apply your preferences at every launch; the counters time the rating request (4.3) or appear in the diagnostics report (3.6), and tips already shown are not repeated.</p>
     <p data-quelle="725b0de52cfd"><strong>Legal basis:</strong> Section 25 (2) No. 2 TDDDG, Art. 6 (1) (b) GDPR (see section 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Legal basis:</strong> Art. 6 (1) (b) GDPR, alternatively (f) (see section 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF export</h3>
-    <p data-quelle="2b4a830da483">Noonstar creates PDF files on the device: the ephemerides of the daily page or of the full year, correction tables, a blank form for reduction by hand, and the round of sights from celestial navigation. The round of sights contains your sights and positions; the correction tables contain the configured height of eye, temperature and air pressure. The file only goes where you send or save it via Save, Share or Print.</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar creates PDF files on the device: the ephemerides of the daily page or of the full year, correction tables, a blank form for reduction by hand, and the round of sights from celestial navigation. The round of sights contains your sights and positions; the correction tables contain the configured height of eye and temperature as well as the air pressure the app is currently using – with the pressure source “Device” or “BaroWatch”, the latest reading (3.2). The file only goes where you send or save it via Save, Share or Print.</p>
     <p data-quelle="da8cfa94d916"><strong>Purpose:</strong> to print, save or pass on almanac pages, tables, the blank form and the round of sights.</p>
     <p data-quelle="725b0de52cfd"><strong>Legal basis:</strong> Section 25 (2) No. 2 TDDDG, Art. 6 (1) (b) GDPR (see section 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Noonstar is distributed via the App Store. Apple handles purchase, download and updates. We receive only aggregated statistics from Apple without personal reference.</p>
+    <p data-quelle="bb4e972307c1">The trial and the purchase of the full version are handled by Apple through the App Store. The app only checks there whether they are active and since when. We do not receive any payment data.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Crash and performance data via Apple</h3>
     <p data-quelle="39fe4d71db48">If you have switched on “Share With App Developers” in system settings under <em>Privacy &amp; Security → Analytics &amp; Improvements</em>, Apple provides us with crash reports and aggregated performance data of the app. Without this consent we receive nothing. You can withdraw consent there at any time.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Legal bases</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>On-device processing</strong> (3.1–3.4, 3.8 and creating the diagnostics report in 3.6): the data does not reach us. The app stores and accesses it on the device because this is strictly necessary for the features you expressly use (Section 25 (2) No. 2 TDDDG); insofar as personal data is processed, this is necessary for using the app (Art. 6 (1) (b) GDPR). The app reads location (3.1) and air pressure (3.2) only with your permission in the system.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>On-device processing</strong> (3.1–3.4, 3.8 and creating the diagnostics report in 3.6): the data does not reach us. The app stores and accesses it on the device because this is strictly necessary for the features you expressly use (Section 25 (2) No. 2 TDDDG); insofar as personal data is processed, this is necessary for using the app (Art. 6 (1) (b) GDPR). The app reads location (3.1) and the device’s air pressure (3.2) only with your permission in the system; it takes pressure values from BaroWatch (3.2) only if you choose this source, and otherwise reads them only in order to be able to offer the source in Settings.</li>
       <li data-quelle="d26fb62490eb"><strong>Calculation cache</strong> (3.5): no personal data; stored on the device under Section 25 (2) No. 2 TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Diagnostics report and support email with us</strong> (3.6, 3.7): Art. 6 (1) (b) GDPR (handling your request about the app), alternatively (f) (legitimate interest in answering requests and fixing errors).</li>
       <li data-quelle="69cfaadb579d"><strong>Crash and performance data via Apple</strong> (4.2): your consent given to Apple, Art. 6 (1) (a) GDPR.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Changes</h2>
     <p data-quelle="c700f3601a28">We update this privacy policy when app features or legal requirements change. The current version is available at this address and is linked in the app.</p>
-    <p data-quelle="dd114de91dc4">Version 1.4, as of <time class="stand" datetime="2026-10-30">30 October 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Version 1.6, as of <time class="stand" datetime="2026-12-23">23 December 2026</time>.</p>
   </section>
 
   <footer>

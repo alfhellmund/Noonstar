@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Política de privacidade</h1>
-    <p data-quelle="45c231448297">Noonstar — versão 1.4, atualizada em <time class="stand" datetime="2026-10-30">30 de outubro de 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — versão 1.6, atualizada em <time class="stand" datetime="2026-12-23">23 de dezembro de 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Outros idiomas</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Pode alterar ou retirar a autorização em qualquer momento nas definições do sistema, em <em>Privacidade e segurança → Serviços de localização → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Pressão atmosférica (barómetro)</h3>
-    <p data-quelle="1fabc6fdbe9a">Se, nas definições, escolher «Dispositivo» em <em>Fonte da pressão</em>, a app Noonstar lê a pressão atmosférica a partir do barómetro do iPad ou do iPhone. Para isso, o sistema pede a autorização «Movimento e fitness». Por predefinição está selecionado «Fixa»; nesse caso, nenhum sensor é lido.</p>
-    <p data-quelle="a02b92488227"><strong>Finalidade:</strong> correção de refração da altura de sextante.</p>
-    <p data-quelle="a256755665e1"><strong>Conservação:</strong> cada nova observação adota o último valor medido, com a hora da medição e a origem. No Mac esta função não existe.</p>
-    <p data-quelle="0783b47a54e2"><strong>Fundamento jurídico:</strong> § 25, n.º 2, ponto 2, da TDDDG, artigo 6.º, n.º 1, alínea b), do RGPD; a app só lê o sensor com a sua autorização «Movimento e fitness» (ver secção 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Pressão atmosférica (barómetro, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Se, nas definições, escolher «Dispositivo» em <em>Fonte da pressão</em>, a app Noonstar lê a pressão atmosférica a partir do barómetro do iPad ou do iPhone. Para isso, o sistema pede a autorização «Movimento e fitness». Por predefinição está selecionado «Fixa»; nesse caso, a app Noonstar não lê nenhum sensor nem adota valores do BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">Se escolher «BaroWatch», a app Noonstar adota em cada nova observação o valor medido mais recente que a app BaroWatch, do mesmo fornecedor, guardou neste dispositivo. Para isso, as duas apps partilham uma área de armazenamento no dispositivo (contentor de grupo de apps); a app Noonstar lê aí apenas o ficheiro com os valores de pressão e não escreve nada nele. Para cada valor, o ficheiro contém também o momento, a fonte e – se conhecida – a altitude; a app Noonstar utiliza apenas a pressão, o momento e a fonte. Para propor «BaroWatch» apenas quando o BaroWatch tem neste dispositivo um valor medido nos últimos 30 minutos, a app Noonstar lê este ficheiro mesmo com outra fonte da pressão, enquanto as definições estiverem a ser apresentadas. O valor então verificado serve apenas para decidir se a fonte é proposta; não é guardado nem adotado numa observação ou num cálculo. Se, com a fonte «BaroWatch» selecionada, não existir um tal valor, a app Noonstar utiliza o barómetro do dispositivo e, caso contrário, o valor fixo; por isso, ao escolher «BaroWatch», o sistema pede a autorização «Movimento e fitness», caso ainda não tenha tomado uma decisão sobre ela.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Finalidade:</strong> correção de refração da altura de sextante e cálculo das tabelas de correção no ecrã e no PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Conservação:</strong> cada nova observação adota o último valor medido, com a hora da medição e a origem. As tabelas de correção calculam com o último valor medido sem o guardar; exportadas em PDF, contêm-no (3.8). No Mac não existe nenhuma das duas fontes.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Fundamento jurídico:</strong> § 25, n.º 2, ponto 2, da TDDDG, artigo 6.º, n.º 1, alínea b), do RGPD; a app só lê o sensor com a sua autorização «Movimento e fitness», e só adota valores do BaroWatch se escolher «BaroWatch» (ver secção 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Dados de navegação: observações, séries de observações, pontos observados, diário de navegação, viagens</h3>
     <p data-quelle="85916c886e22">O que introduz ou calcula na navegação astronómica é guardado pela app Noonstar numa base de dados no contentor da app no dispositivo (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Definições</h3>
     <p data-quelle="1bd94280520d">A app Noonstar guarda nas definições da app no dispositivo definições como unidades, idioma, aspeto, tamanho do texto, altura do olho, temperatura, pressão atmosférica, fonte da pressão, erro instrumental e a apresentação da carta estelar e das camadas da carta. A isto juntam-se contadores técnicos que não saem do dispositivo: o número de arranques da app (para o momento do pedido de avaliação, 4.3), o momento da última entrega de dados de desempenho pela Apple e o número de mensagens de diagnóstico nela contidas (4.2), bem como o estado de apresentação das indicações de utilização.</p>
+    <p data-quelle="76452f253883">Além disso, a app Noonstar guarda no dispositivo quando começou o período experimental e se a versão completa foi comprada.</p>
     <p data-quelle="c4703aa8c25e"><strong>Finalidade:</strong> aplicar as suas preferências em cada arranque; os contadores determinam o momento do pedido de avaliação (4.3) ou aparecem no relatório de diagnóstico (3.6), e as indicações de utilização já mostradas não se repetem.</p>
     <p data-quelle="725b0de52cfd"><strong>Fundamento jurídico:</strong> § 25, n.º 2, ponto 2, da TDDDG, artigo 6.º, n.º 1, alínea b), do RGPD (ver secção 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Fundamento jurídico:</strong> artigo 6.º, n.º 1, alínea b), do RGPD, subsidiariamente, alínea f) (ver secção 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 Exportação em PDF</h3>
-    <p data-quelle="2b4a830da483">A app Noonstar cria ficheiros PDF no dispositivo: as efemérides da página diária ou do ano inteiro, tabelas de correção, um impresso em branco para o cálculo à mão e a série de observações da navegação astronómica. A série de observações contém as suas observações e posições; as tabelas de correção contêm a altura do olho, a temperatura e a pressão atmosférica definidas. O ficheiro só vai para onde o enviar ou guardar através de Guardar, Partilhar ou Imprimir.</p>
+    <p data-quelle="2b1377e2aa9e">A app Noonstar cria ficheiros PDF no dispositivo: as efemérides da página diária ou do ano inteiro, tabelas de correção, um impresso em branco para o cálculo à mão e a série de observações da navegação astronómica. A série de observações contém as suas observações e posições; as tabelas de correção contêm a altura do olho e a temperatura definidas, bem como a pressão atmosférica com que a app está a calcular nesse momento – com a fonte da pressão «Dispositivo» ou «BaroWatch», o último valor medido (3.2). O ficheiro só vai para onde o enviar ou guardar através de Guardar, Partilhar ou Imprimir.</p>
     <p data-quelle="da8cfa94d916"><strong>Finalidade:</strong> imprimir, guardar ou partilhar páginas do almanaque, tabelas, o impresso e a série de observações.</p>
     <p data-quelle="725b0de52cfd"><strong>Fundamento jurídico:</strong> § 25, n.º 2, ponto 2, da TDDDG, artigo 6.º, n.º 1, alínea b), do RGPD (ver secção 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">A app Noonstar é distribuída através da App Store. A compra, o descarregamento e as atualizações são processados pela Apple. Da Apple recebemos apenas estatísticas agregadas, sem referência a pessoas.</p>
+    <p data-quelle="bb4e972307c1">O período experimental e a compra da versão completa são processados pela Apple através da App Store. A app apenas consulta aí se estão em vigor e desde quando. Não recebemos dados de pagamento.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Dados de falhas e de desempenho através da Apple</h3>
     <p data-quelle="39fe4d71db48">Se tiver ativado «Partilhar dados» nas definições do sistema, em <em>Privacidade e segurança → Análise e melhorias</em>, a Apple disponibiliza-nos relatórios de falhas e dados de desempenho agregados da app. Sem este consentimento, não recebemos nada. Pode retirar aí o consentimento em qualquer momento.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Fundamentos jurídicos</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Tratamento no dispositivo</strong> (3.1–3.4, 3.8 e a criação do relatório de diagnóstico em 3.6): os dados não chegam até nós. A app guarda-os no dispositivo e acede-lhes porque tal é estritamente necessário para as funções que utiliza expressamente (§ 25, n.º 2, ponto 2, da TDDDG); na medida em que sejam tratados dados pessoais, tal é necessário para a utilização da app (artigo 6.º, n.º 1, alínea b), do RGPD). A localização (3.1) e a pressão atmosférica (3.2) só são lidas pela app com a sua autorização no sistema.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Tratamento no dispositivo</strong> (3.1–3.4, 3.8 e a criação do relatório de diagnóstico em 3.6): os dados não chegam até nós. A app guarda-os no dispositivo e acede-lhes porque tal é estritamente necessário para as funções que utiliza expressamente (§ 25, n.º 2, ponto 2, da TDDDG); na medida em que sejam tratados dados pessoais, tal é necessário para a utilização da app (artigo 6.º, n.º 1, alínea b), do RGPD). A localização (3.1) e a pressão atmosférica do dispositivo (3.2) só são lidas pela app com a sua autorização no sistema; os valores de pressão do BaroWatch (3.2) só são adotados se escolher essa fonte e, de resto, só são lidos para que a fonte possa ser proposta nas definições.</li>
       <li data-quelle="d26fb62490eb"><strong>Cache de cálculo</strong> (3.5): nenhum dado pessoal; armazenamento no dispositivo nos termos do § 25, n.º 2, ponto 2, da TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Relatório de diagnóstico e mensagem de suporte do nosso lado</strong> (3.6, 3.7): artigo 6.º, n.º 1, alínea b), do RGPD (tratamento do seu pedido relativo à app), subsidiariamente, alínea f) (interesse legítimo em responder a pedidos e corrigir erros).</li>
       <li data-quelle="69cfaadb579d"><strong>Dados de falhas e de desempenho através da Apple</strong> (4.2): o seu consentimento dado à Apple, artigo 6.º, n.º 1, alínea a), do RGPD.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Alterações</h2>
     <p data-quelle="c700f3601a28">Adaptamos esta política de privacidade quando as funções da app ou os requisitos legais se alteram. A versão atual está disponível neste endereço e tem ligação na app.</p>
-    <p data-quelle="dd114de91dc4">Versão 1.4, atualizada em <time class="stand" datetime="2026-10-30">30 de outubro de 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Versão 1.6, atualizada em <time class="stand" datetime="2026-12-23">23 de dezembro de 2026</time>.</p>
   </section>
 
   <footer>

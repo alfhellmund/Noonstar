@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">隐私政策</h1>
-    <p data-quelle="45c231448297">Noonstar — 第 1.4 版，更新日期：<time class="stand" datetime="2026-10-30">2026年10月30日</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — 第 1.6 版，更新日期：<time class="stand" datetime="2026-12-23">2026年12月23日</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">其他语言</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">您可以随时在系统设置的<em>隐私与安全 → 定位服务 → Noonstar</em>中更改或撤回该权限。</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 气压（气压计）</h3>
-    <p data-quelle="1fabc6fdbe9a">如果您在设置的<em>气压来源</em>中选择“设备”，Noonstar 会从 iPad 或 iPhone 的气压计读取气压。为此，系统会请求“运动与健身”权限。出厂设置为“固定值”；此时不读取任何传感器。</p>
-    <p data-quelle="a02b92488227"><strong>目的：</strong>六分仪高度的蒙气差改正。</p>
-    <p data-quelle="a256755665e1"><strong>存储：</strong>每次新的观测都会采用最近的测量值及其测量时间和来源。Mac 上没有此功能。</p>
-    <p data-quelle="0783b47a54e2"><strong>法律基础：</strong>TDDDG第25条第2款第2项、GDPR第6条第1款(b)项；App 仅在您授予“运动与健身”权限后才读取传感器（见第 6 节）。</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 气压（气压计、BaroWatch）</h3>
+    <p data-quelle="b4516d09c2f5">如果您在设置的<em>气压来源</em>中选择“设备”，Noonstar 会从 iPad 或 iPhone 的气压计读取气压。为此，系统会请求“运动与健身”权限。出厂设置为“固定值”；此时 Noonstar 不读取任何传感器，也不采用 BaroWatch 的数值。</p>
+    <p data-quelle="15099c0ab3a0">如果您选择“BaroWatch”，Noonstar 会在每次新的观测中采用同一提供者的 App BaroWatch 在本设备上保存的最新测量值。为此，两个 App 共享设备上的一块存储区域（App Group 容器）；Noonstar 仅读取其中的气压值文件，不向其中写入任何内容。对于每个数值，该文件还包含时间、来源以及（如已知）海拔高度；Noonstar 仅使用其中的气压、时间和来源。为了仅在 BaroWatch 于本设备上有最近 30 分钟内的测量值时才提供“BaroWatch”选项，只要设置界面处于显示状态，即使选择了其他气压来源，Noonstar 也会读取该文件。此时检查的数值仅用于判断是否提供该来源；它既不会被保存，也不会被用于任何观测或计算。如果所选来源为“BaroWatch”而没有这样的数值，Noonstar 会使用设备的气压计，否则使用固定值；因此，如果您尚未就“运动与健身”权限作出决定，系统会在您选择“BaroWatch”时请求该权限。</p>
+    <p data-quelle="1ff8edc474d2"><strong>目的：</strong>六分仪高度的蒙气差改正，以及在屏幕和 PDF 中计算高度改正表。</p>
+    <p data-quelle="b95dfc74017b"><strong>存储：</strong>每次新的观测都会采用最近的测量值及其测量时间和来源。高度改正表使用最近的测量值进行计算，但不保存该值；以 PDF 输出时，其中会包含该值（3.8）。Mac 上这两种来源都不存在。</p>
+    <p data-quelle="3a9454b9bde9"><strong>法律基础：</strong>TDDDG第25条第2款第2项、GDPR第6条第1款(b)项；App 仅在您授予“运动与健身”权限后才读取传感器，并且仅在您选择“BaroWatch”时才采用 BaroWatch 的数值（见第 6 节）。</p>
 
     <h3 data-quelle="77cd8553af35">3.3 航海数据：观测、观测组、观测船位、航海日志、航次</h3>
     <p data-quelle="85916c886e22">您在天文航海中输入或计算的内容，Noonstar 存储在设备 App 容器中的一个数据库里（<code>sessions.sqlite</code>）：</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 设置</h3>
     <p data-quelle="1bd94280520d">单位、语言、外观、字体大小、眼高、气温、气压、气压来源、器差、星图和海图图层显示等设置，Noonstar 存储在设备的 App 设置中。此外还有不会离开设备的技术计数器：App 启动次数（用于确定评分请求的时机，4.3）、Apple 最近一次提供性能数据的时间及其中包含的诊断消息数量（4.2），以及操作提示的显示状态。</p>
+    <p data-quelle="76452f253883">此外，Noonstar 还会在设备上保存试用期的开始时间以及是否已购买完整版。</p>
     <p data-quelle="c4703aa8c25e"><strong>目的：</strong>每次启动时应用您的偏好设置；计数器用于确定评分请求的时机（4.3）或出现在诊断报告中（3.6），已显示过的操作提示不会重复显示。</p>
     <p data-quelle="725b0de52cfd"><strong>法律基础：</strong>TDDDG第25条第2款第2项、GDPR第6条第1款(b)项（见第 6 节）。</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>法律基础：</strong>GDPR第6条第1款(b)项，补充依据(f)项（见第 6 节）。</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF 导出</h3>
-    <p data-quelle="2b4a830da483">Noonstar 在设备上生成 PDF 文件：每日页或全年的天体历、高度改正表、用于手工计算的空白计算表，以及天文航海中的观测组。观测组包含您的观测和船位；高度改正表包含所设定的眼高、气温和气压。文件只会去往您通过保存、分享或打印发送或存放的地方。</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar 在设备上生成 PDF 文件：每日页或全年的天体历、高度改正表、用于手工计算的空白计算表，以及天文航海中的观测组。观测组包含您的观测和船位；高度改正表包含所设定的眼高和气温，以及 App 当时用于计算的气压——气压来源为“设备”或“BaroWatch”时为最近的测量值（3.2）。文件只会去往您通过保存、分享或打印发送或存放的地方。</p>
     <p data-quelle="da8cfa94d916"><strong>目的：</strong>打印、保存或转交历书页面、表格、计算表和观测组。</p>
     <p data-quelle="725b0de52cfd"><strong>法律基础：</strong>TDDDG第25条第2款第2项、GDPR第6条第1款(b)项（见第 6 节）。</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Noonstar 通过 App Store 分发。购买、下载和更新由 Apple 处理。我们从 Apple 仅获得不涉及个人身份的汇总统计数据。</p>
+    <p data-quelle="bb4e972307c1">试用期和完整版的购买由 Apple 通过 App Store 处理。App 仅向 App Store 查询它们是否有效以及自何时起有效。我们不会收到支付数据。</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 通过 Apple 获得的崩溃和性能数据</h3>
     <p data-quelle="39fe4d71db48">如果您在系统设置的<em>隐私与安全 → 分析与改进</em>中开启了“与App开发者共享”，Apple 会向我们提供该 App 的崩溃报告和汇总的性能数据。没有这项同意，我们不会获得任何数据。您可以随时在该处撤回同意。</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. 法律基础</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>设备上的处理</strong>（3.1–3.4、3.8 以及 3.6 中诊断报告的生成）：数据不会到达我们这里。App 在设备上存储并访问这些数据，因为这对于您明确使用的功能是绝对必要的（TDDDG第25条第2款第2项）；在处理个人数据的范围内，这是使用 App 所必需的（GDPR第6条第1款(b)项）。App 仅在您于系统中授权后才读取位置（3.1）和气压（3.2）。</li>
+      <li data-quelle="4c4e8dba3c28"><strong>设备上的处理</strong>（3.1–3.4、3.8 以及 3.6 中诊断报告的生成）：数据不会到达我们这里。App 在设备上存储并访问这些数据，因为这对于您明确使用的功能是绝对必要的（TDDDG第25条第2款第2项）；在处理个人数据的范围内，这是使用 App 所必需的（GDPR第6条第1款(b)项）。App 仅在您于系统中授权后才读取位置（3.1）和设备的气压（3.2）；仅当您选择该来源时才采用 BaroWatch 的气压值（3.2），否则读取这些数值只是为了能够在设置中提供该来源。</li>
       <li data-quelle="d26fb62490eb"><strong>计算缓存</strong>（3.5）：不含个人数据；依据 TDDDG第25条第2款第2项存储在设备上。</li>
       <li data-quelle="b3ec8681c075"><strong>我们处的诊断报告和支持邮件</strong>（3.6、3.7）：GDPR第6条第1款(b)项（处理您有关 App 的请求），补充依据(f)项（答复请求和修复错误的正当利益）。</li>
       <li data-quelle="69cfaadb579d"><strong>通过 Apple 获得的崩溃和性能数据</strong>（4.2）：您向 Apple 作出的同意，GDPR第6条第1款(a)项。</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. 变更</h2>
     <p data-quelle="c700f3601a28">当 App 的功能或法律要求发生变化时，我们会修订本隐私政策。最新版本发布于此地址，并在 App 中提供链接。</p>
-    <p data-quelle="dd114de91dc4">第 1.4 版，更新日期：<time class="stand" datetime="2026-10-30">2026年10月30日</time>。</p>
+    <p data-quelle="ea40d56dd1fa">第 1.6 版，更新日期：<time class="stand" datetime="2026-12-23">2026年12月23日</time>。</p>
   </section>
 
   <footer>

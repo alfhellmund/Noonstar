@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Tietosuojaseloste</h1>
-    <p data-quelle="45c231448297">Noonstar — Versio 1.4, päivitetty <time class="stand" datetime="2026-10-30">30. lokakuuta 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — Versio 1.6, päivitetty <time class="stand" datetime="2026-12-23">23. joulukuuta 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Muut kielet</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Voitte muuttaa luvan tai peruuttaa sen milloin tahansa järjestelmäasetuksissa kohdassa <em>Tietosuoja ja suojaus → Sijaintipalvelut → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Ilmanpaine (barometri)</h3>
-    <p data-quelle="1fabc6fdbe9a">Jos valitsette asetuksissa kohdassa <em>Paineen lähde</em> vaihtoehdon ”laite”, Noonstar lukee ilmanpaineen iPadin tai iPhonen barometrista. Tätä varten järjestelmä pyytää lupaa ”Liike ja kuntoilu”. Oletuksena on valittu ”Kiinteä”; silloin anturia ei lueta.</p>
-    <p data-quelle="a02b92488227"><strong>Käsittelyn tarkoitus:</strong> sekstanttikorkeuden refraktiokorjaus.</p>
-    <p data-quelle="a256755665e1"><strong>Tallentaminen:</strong> Jokainen uusi havainto ottaa viimeisimmän mittausarvon mittausajan ja alkuperän kanssa. Macissa tätä toimintoa ei ole.</p>
-    <p data-quelle="0783b47a54e2"><strong>Käsittelyn oikeusperuste:</strong> TDDDG:n 25 §:n 2 momentin 2 kohta, tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta; appi lukee anturia vain, jos olette antanut luvan ”Liike ja kuntoilu” (ks. kohta 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Ilmanpaine (barometri, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Jos valitsette asetuksissa kohdassa <em>Paineen lähde</em> vaihtoehdon ”laite”, Noonstar lukee ilmanpaineen iPadin tai iPhonen barometrista. Tätä varten järjestelmä pyytää lupaa ”Liike ja kuntoilu”. Oletuksena on valittu ”Kiinteä”; silloin Noonstar ei lue mitään anturia eikä ota arvoja BaroWatchista.</p>
+    <p data-quelle="15099c0ab3a0">Jos valitsette vaihtoehdon ”BaroWatch”, Noonstar ottaa jokaiseen uuteen havaintoon viimeisimmän mittausarvon, jonka saman palveluntarjoajan BaroWatch-appi on tallentanut tälle laitteelle. Tätä varten molemmat apit jakavat laitteella olevan tallennusalueen (appiryhmän säilö); Noonstar vain lukee sieltä painearvot sisältävän tiedoston eikä kirjoita siihen mitään. Tiedosto sisältää jokaisesta arvosta myös ajankohdan, lähteen ja – siltä osin kuin se on tiedossa – korkeuden; Noonstar käyttää niistä vain paineen, ajankohdan ja lähteen. Jotta ”BaroWatch” tarjottaisiin vain silloin, kun BaroWatchilla on tällä laitteella mittausarvo viimeisten 30 minuutin ajalta, Noonstar lukee tämän tiedoston myös muun painelähteen ollessa valittuna niin kauan kuin asetukset ovat näkyvissä. Tällöin tarkistettua arvoa käytetään vain sen ratkaisemiseen, tarjotaanko lähdettä; sitä ei tallenneta eikä oteta havaintoon tai laskelmaan. Jos valittuna on lähde ”BaroWatch” eikä tällaista arvoa ole, Noonstar käyttää laitteen barometria ja muuten kiinteää arvoa; siksi järjestelmä pyytää ”BaroWatch”-vaihtoehtoa valittaessa lupaa ”Liike ja kuntoilu”, jos ette ole vielä päättänyt siitä.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Käsittelyn tarkoitus:</strong> sekstanttikorkeuden refraktiokorjaus ja korjaustaulukoiden laskeminen näytöllä ja PDF-tiedostossa.</p>
+    <p data-quelle="b95dfc74017b"><strong>Tallentaminen:</strong> Jokainen uusi havainto ottaa viimeisimmän mittausarvon mittausajan ja alkuperän kanssa. Korjaustaulukot laskevat viimeisimmällä mittausarvolla tallentamatta sitä; PDF-tiedostona tulostettuina ne sisältävät sen (3.8). Macissa kumpaakaan lähdettä ei ole.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Käsittelyn oikeusperuste:</strong> TDDDG:n 25 §:n 2 momentin 2 kohta, tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta; appi lukee anturia vain, jos olette antanut luvan ”Liike ja kuntoilu”, ja ottaa arvoja BaroWatchista vain, jos valitsette vaihtoehdon ”BaroWatch” (ks. kohta 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Navigointitiedot: havainnot, havaintosarjat, havaitut paikat, lokikirja, merimatkat</h3>
     <p data-quelle="85916c886e22">Mitä syötätte tai laskette tähtinavigoinnissa, sen Noonstar tallentaa tietokantaan laitteen apin säilöön (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Asetukset</h3>
     <p data-quelle="1bd94280520d">Asetukset, kuten yksiköt, kieli, ulkoasu, fonttikoko, silmän korkeus, lämpötila, ilmanpaine, paineen lähde, instrumenttivirhe sekä tähtikartan ja karttatasojen näyttö, Noonstar tallentaa laitteen apin asetuksiin. Lisäksi on teknisiä laskureita, jotka eivät poistu laitteelta: apin käynnistyskertojen määrä (arviointipyynnön ajankohtaa varten, 4.3), Applen viimeisimmän suorituskykytietotoimituksen ajankohta ja siihen sisältyneiden diagnostiikkailmoitusten määrä (4.2) sekä käyttövinkkien näyttötila.</p>
+    <p data-quelle="76452f253883">Lisäksi Noonstar tallentaa laitteelle, milloin kokeilujakso alkoi ja onko täysversio ostettu.</p>
     <p data-quelle="c4703aa8c25e"><strong>Käsittelyn tarkoitus:</strong> soveltaa esiasetuksianne jokaisella käynnistyskerralla; laskurit määräävät arviointipyynnön ajankohdan (4.3) tai näkyvät diagnostiikkaraportissa (3.6), eikä jo näytettyjä käyttövinkkejä toisteta.</p>
     <p data-quelle="725b0de52cfd"><strong>Käsittelyn oikeusperuste:</strong> TDDDG:n 25 §:n 2 momentin 2 kohta, tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta (ks. kohta 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Käsittelyn oikeusperuste:</strong> tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta, toissijaisesti f alakohta (ks. kohta 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF-vienti</h3>
-    <p data-quelle="2b4a830da483">Noonstar luo laitteella PDF-tiedostoja: päiväsivun tai koko vuoden efemeridit, korjaustaulukot, tyhjän laskulomakkeen laskentaan käsin ja tähtinavigoinnin havaintosarjan. Havaintosarja sisältää havaintonne ja paikkanne; korjaustaulukot sisältävät asetetun silmän korkeuden, lämpötilan ja ilmanpaineen. Tiedosto menee vain sinne, minne lähetätte tai tallennatte sen toiminnoilla Tallenna, Jaa tai Tulosta.</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar luo laitteella PDF-tiedostoja: päiväsivun tai koko vuoden efemeridit, korjaustaulukot, tyhjän laskulomakkeen laskentaan käsin ja tähtinavigoinnin havaintosarjan. Havaintosarja sisältää havaintonne ja paikkanne; korjaustaulukot sisältävät asetetun silmän korkeuden ja lämpötilan sekä ilmanpaineen, jolla appi parhaillaan laskee – painelähteen ollessa ”laite” tai ”BaroWatch” viimeisimmän mittausarvon (3.2). Tiedosto menee vain sinne, minne lähetätte tai tallennatte sen toiminnoilla Tallenna, Jaa tai Tulosta.</p>
     <p data-quelle="da8cfa94d916"><strong>Käsittelyn tarkoitus:</strong> almanakkasivujen, taulukoiden, laskulomakkeen ja havaintosarjan tulostaminen, tallentaminen tai välittäminen eteenpäin.</p>
     <p data-quelle="725b0de52cfd"><strong>Käsittelyn oikeusperuste:</strong> TDDDG:n 25 §:n 2 momentin 2 kohta, tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta (ks. kohta 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Noonstar-appia jaellaan App Storen kautta. Ostot, lataukset ja päivitykset hoitaa Apple. Saamme Applelta vain koottuja tilastoja, joista ei voi tunnistaa henkilöitä.</p>
+    <p data-quelle="bb4e972307c1">Kokeilujakson ja täysversion oston hoitaa Apple App Storen kautta. Appi ainoastaan kysyy sieltä, ovatko ne voimassa ja mistä lähtien. Emme saa maksutietoja.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Kaatumis- ja suorituskykytiedot Applen kautta</h3>
     <p data-quelle="39fe4d71db48">Jos olette laittanut järjestelmäasetuksissa kohdassa <em>Tietosuoja ja suojaus → Analyysi ja parannukset</em> päälle valinnan ”Jaa appikehittäjien kanssa”, Apple toimittaa meille apin kaatumisraportit ja koottuja suorituskykytietoja. Ilman tätä suostumusta emme saa mitään. Voitte peruuttaa suostumuksen siellä milloin tahansa.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Käsittelyn oikeusperusteet</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Käsittely laitteella</strong> (3.1–3.4, 3.8 sekä diagnostiikkaraportin luominen kohdassa 3.6): Tiedot eivät tule meille. Appi tallentaa ne laitteelle ja käyttää niitä, koska se on ehdottoman välttämätöntä nimenomaisesti käyttämienne toimintojen kannalta (TDDDG:n 25 §:n 2 momentin 2 kohta); siltä osin kuin henkilötietoja käsitellään, se on tarpeen apin käyttämiseksi (tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta). Sijaintia (3.1) ja ilmanpainetta (3.2) appi lukee vain, jos olette antanut luvan järjestelmässä.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Käsittely laitteella</strong> (3.1–3.4, 3.8 sekä diagnostiikkaraportin luominen kohdassa 3.6): Tiedot eivät tule meille. Appi tallentaa ne laitteelle ja käyttää niitä, koska se on ehdottoman välttämätöntä nimenomaisesti käyttämienne toimintojen kannalta (TDDDG:n 25 §:n 2 momentin 2 kohta); siltä osin kuin henkilötietoja käsitellään, se on tarpeen apin käyttämiseksi (tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta). Sijaintia (3.1) ja laitteen ilmanpainetta (3.2) appi lukee vain, jos olette antanut luvan järjestelmässä; BaroWatchin painearvot (3.2) se ottaa käyttöön vain, jos valitsette tämän lähteen, ja muutoin lukee niitä vain voidakseen tarjota lähdettä asetuksissa.</li>
       <li data-quelle="d26fb62490eb"><strong>Laskentavälimuisti</strong> (3.5): ei henkilötietoja; tallentaminen laitteelle TDDDG:n 25 §:n 2 momentin 2 kohdan mukaisesti.</li>
       <li data-quelle="b3ec8681c075"><strong>Diagnostiikkaraportti ja tukisähköposti meillä</strong> (3.6, 3.7): tietosuoja-asetuksen 6 artiklan 1 kohdan b alakohta (appia koskevan yhteydenottonne käsittely), toissijaisesti f alakohta (oikeutettu etu vastata yhteydenottoihin ja korjata virheitä).</li>
       <li data-quelle="69cfaadb579d"><strong>Kaatumis- ja suorituskykytiedot Applen kautta</strong> (4.2): Applelle antamanne suostumus, tietosuoja-asetuksen 6 artiklan 1 kohdan a alakohta.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Muutokset</h2>
     <p data-quelle="c700f3601a28">Päivitämme tätä tietosuojaselostetta, kun apin toiminnot tai lakisääteiset vaatimukset muuttuvat. Voimassa oleva versio on saatavilla tässä osoitteessa, ja siihen on linkki apissa.</p>
-    <p data-quelle="dd114de91dc4">Versio 1.4, päivitetty <time class="stand" datetime="2026-10-30">30. lokakuuta 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Versio 1.6, päivitetty <time class="stand" datetime="2026-12-23">23. joulukuuta 2026</time>.</p>
   </section>
 
   <footer>

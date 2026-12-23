@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Gizlilik Politikası</h1>
-    <p data-quelle="45c231448297">Noonstar — Sürüm 1.4, güncelleme tarihi: <time class="stand" datetime="2026-10-30">30 Ekim 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — Sürüm 1.6, güncelleme tarihi: <time class="stand" datetime="2026-12-23">23 Aralık 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Diğer diller</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">İzni istediğiniz zaman sistem ayarlarında <em>Gizlilik ve Güvenlik → Konum Servisleri → Noonstar</em> altında değiştirebilir veya geri alabilirsiniz.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Hava basıncı (barometre)</h3>
-    <p data-quelle="1fabc6fdbe9a">Ayarlarda <em>Basınç kaynağı</em> altında “Cihaz” seçeneğini seçerseniz Noonstar, hava basıncını iPad’in veya iPhone’un barometresinden okur. Bunun için sistem “Hareket ve Fitness” izni ister. Varsayılan ayar “Sabit”tir; bu durumda hiçbir sensör okunmaz.</p>
-    <p data-quelle="a02b92488227"><strong>Amaç:</strong> sekstant yüksekliğinin kırılma düzeltmesi.</p>
-    <p data-quelle="a256755665e1"><strong>Saklama:</strong> Her yeni gözlem, son ölçüm değerini ölçüm zamanı ve kaynağıyla birlikte devralır. Mac’te bu işlev yoktur.</p>
-    <p data-quelle="0783b47a54e2"><strong>Hukuki sebep:</strong> TDDDG § 25 f. 2 b. 2, GDPR m. 6/1-b; uygulama sensörü yalnızca “Hareket ve Fitness” izninizle okur (bkz. Bölüm 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Hava basıncı (barometre, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Ayarlarda <em>Basınç kaynağı</em> altında “Cihaz” seçeneğini seçerseniz Noonstar, hava basıncını iPad’in veya iPhone’un barometresinden okur. Bunun için sistem “Hareket ve Fitness” izni ister. Varsayılan ayar “Sabit”tir; bu durumda Noonstar hiçbir sensör okumaz ve BaroWatch’tan hiçbir değer devralmaz.</p>
+    <p data-quelle="15099c0ab3a0">“BaroWatch” seçeneğini seçerseniz Noonstar, aynı sağlayıcının BaroWatch uygulamasının bu cihazda sakladığı en son ölçüm değerini her yeni gözleme aktarır. Bunun için iki uygulama cihazdaki bir depolama alanını paylaşır (App Group kapsayıcısı); Noonstar orada yalnızca basınç değerlerini içeren dosyayı okur ve dosyaya hiçbir şey yazmaz. Dosya her değer için zamanı, kaynağı ve bilindiği ölçüde yüksekliği de içerir; Noonstar bunlardan yalnızca basıncı, zamanı ve kaynağı kullanır. “BaroWatch” seçeneğini yalnızca BaroWatch’ta bu cihazda son 30 dakikaya ait bir ölçüm değeri olduğunda sunabilmek için Noonstar, ayarlar görüntülendiği sürece bu dosyayı başka bir basınç kaynağı seçiliyken de okur. Bu sırada denetlenen değer yalnızca kaynağın sunulup sunulmayacağına karar vermeye yarar; saklanmaz ve bir gözleme veya hesaba aktarılmaz. “BaroWatch” kaynağı seçiliyken böyle bir değer yoksa Noonstar cihazın barometresini, o da olmazsa sabit değeri kullanır; bu nedenle “Hareket ve Fitness” izni hakkında henüz karar vermediyseniz sistem, “BaroWatch” seçeneğini seçtiğinizde bu izni ister.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Amaç:</strong> sekstant yüksekliğinin kırılma düzeltmesi ve düzeltme tablolarının ekranda ve PDF’de hesaplanması.</p>
+    <p data-quelle="b95dfc74017b"><strong>Saklama:</strong> Her yeni gözlem, son ölçüm değerini ölçüm zamanı ve kaynağıyla birlikte devralır. Düzeltme tabloları son ölçüm değeriyle hesap yapar, ancak bu değeri saklamaz; PDF olarak çıktı alındığında tablolar bu değeri içerir (3.8). Mac’te iki kaynak da yoktur.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Hukuki sebep:</strong> TDDDG § 25 f. 2 b. 2, GDPR m. 6/1-b; uygulama sensörü yalnızca “Hareket ve Fitness” izninizle okur, BaroWatch değerlerini ise yalnızca “BaroWatch” seçeneğini seçerseniz devralır (bkz. Bölüm 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Seyir verileri: gözlemler, gözlem turları, astronomik mevkiler, seyir defteri, seferler</h3>
     <p data-quelle="85916c886e22">Göksel seyirde girdiğiniz veya hesapladığınız verileri Noonstar, cihazdaki uygulama kapsayıcısında bulunan bir veritabanında saklar (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Ayarlar</h3>
     <p data-quelle="1bd94280520d">Birimler, dil, görünüm, yazı boyutu, göz yüksekliği, sıcaklık, hava basıncı, basınç kaynağı, alet hatası ile yıldız haritası ve harita katmanları görünümü gibi ayarları Noonstar, cihazdaki uygulama ayarlarında saklar. Bunlara cihazdan çıkmayan teknik sayaçlar eklenir: uygulamanın açılma sayısı (değerlendirme isteğinin zamanlaması için, 4.3), Apple’ın son performans verisi teslimatının zamanı ve bu teslimattaki tanılama mesajlarının sayısı (4.2) ile kullanım ipuçlarının gösterim durumu.</p>
+    <p data-quelle="76452f253883">Ayrıca Noonstar, deneme süresinin ne zaman başladığını ve Tam Sürümün satın alınıp alınmadığını cihazda saklar.</p>
     <p data-quelle="c4703aa8c25e"><strong>Amaç:</strong> tercihlerinizi her açılışta uygulamak; sayaçlar değerlendirme isteğinin zamanını belirler (4.3) veya tanılama raporunda yer alır (3.6) ve daha önce gösterilmiş kullanım ipuçları tekrarlanmaz.</p>
     <p data-quelle="725b0de52cfd"><strong>Hukuki sebep:</strong> TDDDG § 25 f. 2 b. 2, GDPR m. 6/1-b (bkz. Bölüm 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Hukuki sebep:</strong> GDPR m. 6/1-b, ikincil olarak (f) bendi (bkz. Bölüm 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF dışa aktarma</h3>
-    <p data-quelle="2b4a830da483">Noonstar, cihazda PDF dosyaları oluşturur: günlük sayfanın veya tüm yılın efemerisleri, düzeltme tabloları, elle hesap için boş bir hesap föyü ve göksel seyirden gözlem turu. Gözlem turu gözlemlerinizi ve mevkilerinizi içerir; düzeltme tabloları ayarlanmış göz yüksekliğini, sıcaklığı ve hava basıncını içerir. Dosya yalnızca Kaydet, Paylaş veya Yazdır ile gönderdiğiniz ya da kaydettiğiniz yere gider.</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar, cihazda PDF dosyaları oluşturur: günlük sayfanın veya tüm yılın efemerisleri, düzeltme tabloları, elle hesap için boş bir hesap föyü ve göksel seyirden gözlem turu. Gözlem turu gözlemlerinizi ve mevkilerinizi içerir; düzeltme tabloları ayarlanmış göz yüksekliğini ve sıcaklığı, ayrıca uygulamanın o anda hesapta kullandığı hava basıncını içerir; basınç kaynağı “Cihaz” veya “BaroWatch” ise bu, son ölçüm değeridir (3.2). Dosya yalnızca Kaydet, Paylaş veya Yazdır ile gönderdiğiniz ya da kaydettiğiniz yere gider.</p>
     <p data-quelle="da8cfa94d916"><strong>Amaç:</strong> almanak sayfalarını, tabloları, hesap föyünü ve gözlem turunu yazdırmak, kaydetmek veya iletmek.</p>
     <p data-quelle="725b0de52cfd"><strong>Hukuki sebep:</strong> TDDDG § 25 f. 2 b. 2, GDPR m. 6/1-b (bkz. Bölüm 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Noonstar, App Store üzerinden dağıtılır. Satın alma, indirme ve güncellemeleri Apple yürütür. Apple’dan yalnızca kişiyle ilişkilendirilemeyen toplu istatistikler alırız.</p>
+    <p data-quelle="bb4e972307c1">Deneme süresini ve Tam Sürümün satın alınmasını Apple, App Store üzerinden yürütür. Uygulama oradan yalnızca bunların geçerli olup olmadığını ve ne zamandan beri geçerli olduğunu sorgular. Ödeme verilerini almayız.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Apple üzerinden çökme ve performans verileri</h3>
     <p data-quelle="39fe4d71db48">Sistem ayarlarında <em>Gizlilik ve Güvenlik → Analizler ve İyileştirmeler</em> altında “Geliştiricilerle Paylaş” seçeneğini açtıysanız, Apple bize uygulamanın çökme raporlarını ve toplu performans verilerini sağlar. Bu rıza olmadan hiçbir şey almayız. Rızanızı orada istediğiniz zaman geri alabilirsiniz.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Hukuki sebepler</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Cihazda işleme</strong> (3.1–3.4, 3.8 ve 3.6’da tanılama raporunun oluşturulması): Veriler bize ulaşmaz. Uygulama verileri cihazda saklar ve onlara erişir, çünkü bu, açıkça kullandığınız işlevler için kesinlikle gereklidir (TDDDG § 25 f. 2 b. 2); kişisel veriler işlendiği ölçüde bu, uygulamanın kullanımı için gereklidir (GDPR m. 6/1-b). Uygulama konumu (3.1) ve hava basıncını (3.2) yalnızca sistemde verdiğiniz izinle okur.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Cihazda işleme</strong> (3.1–3.4, 3.8 ve 3.6’da tanılama raporunun oluşturulması): Veriler bize ulaşmaz. Uygulama verileri cihazda saklar ve onlara erişir, çünkü bu, açıkça kullandığınız işlevler için kesinlikle gereklidir (TDDDG § 25 f. 2 b. 2); kişisel veriler işlendiği ölçüde bu, uygulamanın kullanımı için gereklidir (GDPR m. 6/1-b). Uygulama konumu (3.1) ve cihazın hava basıncını (3.2) yalnızca sistemde verdiğiniz izinle okur; BaroWatch basınç değerlerini (3.2) yalnızca bu kaynağı seçerseniz devralır, aksi hâlde onları yalnızca kaynağı ayarlarda sunabilmek için okur.</li>
       <li data-quelle="d26fb62490eb"><strong>Hesaplama önbelleği</strong> (3.5): kişisel veri yoktur; cihazda saklama TDDDG § 25 f. 2 b. 2 uyarınca.</li>
       <li data-quelle="b3ec8681c075"><strong>Tarafımızdaki tanılama raporu ve destek e-postası</strong> (3.6, 3.7): GDPR m. 6/1-b (uygulamaya ilişkin talebinizin işlenmesi), ikincil olarak (f) bendi (talepleri yanıtlama ve hataları giderme meşru menfaati).</li>
       <li data-quelle="69cfaadb579d"><strong>Apple üzerinden çökme ve performans verileri</strong> (4.2): Apple’a verdiğiniz rıza, GDPR m. 6/1-a.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Değişiklikler</h2>
     <p data-quelle="c700f3601a28">Uygulamanın işlevleri veya yasal gereklilikler değiştiğinde bu Gizlilik Politikasını güncelleriz. Güncel sürüm bu adreste yer alır ve uygulamada bağlantısı verilmiştir.</p>
-    <p data-quelle="dd114de91dc4">Sürüm 1.4, güncelleme tarihi: <time class="stand" datetime="2026-10-30">30 Ekim 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Sürüm 1.6, güncelleme tarihi: <time class="stand" datetime="2026-12-23">23 Aralık 2026</time>.</p>
   </section>
 
   <footer>

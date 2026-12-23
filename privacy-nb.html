@@ -10,7 +10,7 @@
 <main>
   <header>
     <h1 data-quelle="a1235efbc18d">Personvernerklæring</h1>
-    <p data-quelle="45c231448297">Noonstar — versjon 1.4, sist oppdatert <time class="stand" datetime="2026-10-30">30. oktober 2026</time></p>
+    <p data-quelle="a804aef3fe5c">Noonstar — versjon 1.6, sist oppdatert <time class="stand" datetime="2026-12-23">23. desember 2026</time></p>
     <p><a class="andere-sprachen" href="privacy.html" data-quelle="84041901390a">Andre språk</a></p>
   </header>
 
@@ -47,11 +47,12 @@
     </ul>
     <p data-quelle="5fa9478c86e8">Du kan når som helst endre eller trekke tilbake tillatelsen i systeminnstillingene under <em>Personvern og sikkerhet → Stedstjenester → Noonstar</em>.</p>
 
-    <h3 data-quelle="4e338ab51122">3.2 Lufttrykk (barometer)</h3>
-    <p data-quelle="1fabc6fdbe9a">Velger du «Enhet» under <em>Trykkilde</em> i innstillingene, leser Noonstar lufttrykket fra barometeret i iPad eller iPhone. For dette ber systemet om tillatelsen «Bevegelse og kondisjon». Som standard er «Fast» valgt; da leses ingen sensor.</p>
-    <p data-quelle="a02b92488227"><strong>Formål:</strong> refraksjonsrettelse av sekstanthøyden.</p>
-    <p data-quelle="a256755665e1"><strong>Lagring:</strong> Hver ny observasjon overtar den siste måleverdien med måletidspunkt og opprinnelse. På Mac finnes ikke denne funksjonen.</p>
-    <p data-quelle="0783b47a54e2"><strong>Rettslig grunnlag:</strong> § 25 ledd 2 nr. 2 TDDDG, artikkel 6 nr. 1 bokstav b) i GDPR; appen leser sensoren bare med din tillatelse «Bevegelse og kondisjon» (se avsnitt 6).</p>
+    <h3 data-quelle="4e3d9496dacb">3.2 Lufttrykk (barometer, BaroWatch)</h3>
+    <p data-quelle="b4516d09c2f5">Velger du «Enhet» under <em>Trykkilde</em> i innstillingene, leser Noonstar lufttrykket fra barometeret i iPad eller iPhone. For dette ber systemet om tillatelsen «Bevegelse og kondisjon». Som standard er «Fast» valgt; da leser Noonstar ingen sensor og overtar ingen verdier fra BaroWatch.</p>
+    <p data-quelle="15099c0ab3a0">Velger du «BaroWatch», overtar Noonstar i hver ny observasjon den nyeste måleverdien som appen BaroWatch fra samme leverandør har lagret på denne enheten. For dette deler de to appene et lagringsområde på enheten (App Group-container); Noonstar leser bare filen med trykkverdiene der og skriver ingenting i den. Filen inneholder også tidspunkt, kilde og – så langt den er kjent – høyden for hver verdi; Noonstar bruker bare trykk, tidspunkt og kilde av dette. For å tilby «BaroWatch» bare når BaroWatch har en måleverdi fra de siste 30 minuttene på denne enheten, leser Noonstar denne filen også når en annen trykkilde er valgt, så lenge innstillingene vises. Verdien som kontrolleres da, brukes bare til å avgjøre om kilden skal tilbys; den verken lagres eller overtas i en observasjon eller beregning. Hvis «BaroWatch» er valgt som kilde og det ikke finnes en slik verdi, bruker Noonstar barometeret i enheten, og ellers den faste verdien; derfor ber systemet om tillatelsen «Bevegelse og kondisjon» når du velger «BaroWatch», dersom du ikke allerede har tatt stilling til den.</p>
+    <p data-quelle="1ff8edc474d2"><strong>Formål:</strong> refraksjonsrettelse av sekstanthøyden og beregning av tabellene for høyderettelser på skjermen og i PDF.</p>
+    <p data-quelle="b95dfc74017b"><strong>Lagring:</strong> Hver ny observasjon overtar den siste måleverdien med måletidspunkt og opprinnelse. Tabellene for høyderettelser regner med den siste måleverdien uten å lagre den; eksportert som PDF inneholder de den (3.8). På Mac finnes ingen av de to kildene.</p>
+    <p data-quelle="3a9454b9bde9"><strong>Rettslig grunnlag:</strong> § 25 ledd 2 nr. 2 TDDDG, artikkel 6 nr. 1 bokstav b) i GDPR; appen leser sensoren bare med din tillatelse «Bevegelse og kondisjon», og verdier fra BaroWatch overtar den bare når du velger «BaroWatch» (se avsnitt 6).</p>
 
     <h3 data-quelle="77cd8553af35">3.3 Navigasjonsdata: observasjoner, observasjonsrunder, observerte posisjoner, loggbok, reiser</h3>
     <p data-quelle="85916c886e22">Det du legger inn eller beregner i astronomisk navigasjon, lagrer Noonstar i en database i appens container på enheten (<code>sessions.sqlite</code>):</p>
@@ -67,6 +68,7 @@
 
     <h3 data-quelle="f5750a5d7231">3.4 Innstillinger</h3>
     <p data-quelle="1bd94280520d">Innstillinger som enheter, språk, utseende, skriftstørrelse, øyehøyde, temperatur, lufttrykk, trykkilde, instrumentfeil samt visning av stjernekart og kartlag lagrer Noonstar i appens innstillinger på enheten. I tillegg kommer tekniske tellere som ikke forlater enheten: antall appstarter (for tidspunktet for vurderingsforespørselen, 4.3), tidspunktet for Apples siste levering av ytelsesdata og antall diagnosemeldinger i den (4.2), samt visningsstatus for brukstipsene.</p>
+    <p data-quelle="76452f253883">I tillegg lagrer Noonstar på enheten når prøveperioden startet, og om fullversjonen er kjøpt.</p>
     <p data-quelle="c4703aa8c25e"><strong>Formål:</strong> bruke forhåndsinnstillingene dine ved hver start; tellerne bestemmer tidspunktet for vurderingsforespørselen (4.3) eller vises i diagnoserapporten (3.6), og brukstips som allerede er vist, gjentas ikke.</p>
     <p data-quelle="725b0de52cfd"><strong>Rettslig grunnlag:</strong> § 25 ledd 2 nr. 2 TDDDG, artikkel 6 nr. 1 bokstav b) i GDPR (se avsnitt 6).</p>
 
@@ -96,7 +98,7 @@
     <p data-quelle="f00e8353cbde"><strong>Rettslig grunnlag:</strong> artikkel 6 nr. 1 bokstav b) i GDPR, subsidiært bokstav f) (se avsnitt 6).</p>
 
     <h3 data-quelle="0fc56c78e1cc">3.8 PDF-eksport</h3>
-    <p data-quelle="2b4a830da483">Noonstar lager PDF-filer på enheten: efemeridene for dagssiden eller for hele året, tabeller for høyderettelser, et tomt skjema for beregning for hånd og observasjonsrunden fra astronomisk navigasjon. Observasjonsrunden inneholder observasjonene og posisjonene dine; tabellene for høyderettelser inneholder innstilt øyehøyde, temperatur og lufttrykk. Filen går bare dit du sender eller legger den via Lagre, Del eller Skriv ut.</p>
+    <p data-quelle="2b1377e2aa9e">Noonstar lager PDF-filer på enheten: efemeridene for dagssiden eller for hele året, tabeller for høyderettelser, et tomt skjema for beregning for hånd og observasjonsrunden fra astronomisk navigasjon. Observasjonsrunden inneholder observasjonene og posisjonene dine; tabellene for høyderettelser inneholder innstilt øyehøyde og temperatur samt lufttrykket appen regner med i øyeblikket – med trykkilden «Enhet» eller «BaroWatch» den siste måleverdien (3.2). Filen går bare dit du sender eller legger den via Lagre, Del eller Skriv ut.</p>
     <p data-quelle="da8cfa94d916"><strong>Formål:</strong> skrive ut, lagre eller gi videre almanakksider, tabeller, skjema og observasjonsrunde.</p>
     <p data-quelle="725b0de52cfd"><strong>Rettslig grunnlag:</strong> § 25 ledd 2 nr. 2 TDDDG, artikkel 6 nr. 1 bokstav b) i GDPR (se avsnitt 6).</p>
 
@@ -105,6 +107,7 @@
 
     <h3 data-quelle="c4424d160bca">4.1 App Store</h3>
     <p data-quelle="5206346ead63">Noonstar distribueres via App Store. Kjøp, nedlasting og oppdateringer håndteres av Apple. Vi mottar fra Apple bare sammenstilt statistikk som ikke kan knyttes til enkeltpersoner.</p>
+    <p data-quelle="bb4e972307c1">Prøveperioden og kjøpet av fullversjonen håndteres av Apple via App Store. Appen spør der bare om de gjelder, og siden når. Vi mottar ingen betalingsopplysninger.</p>
 
     <h3 data-quelle="6d99b4dc224f">4.2 Krasj- og ytelsesdata via Apple</h3>
     <p data-quelle="39fe4d71db48">Hvis du har slått på «Del med apputviklere» i systeminnstillingene under <em>Personvern og sikkerhet → Analyse og forbedringer</em>, gjør Apple krasjrapporter og sammenstilte ytelsesdata for appen tilgjengelige for oss. Uten dette samtykket mottar vi ingenting. Du kan når som helst trekke tilbake samtykket der.</p>
@@ -126,7 +129,7 @@
 
     <h2 data-quelle="6baa0ef44eb8">6. Rettslige grunnlag</h2>
     <ul>
-      <li data-quelle="049dc5e55a30"><strong>Behandling på enheten</strong> (3.1–3.4, 3.8 og opprettelsen av diagnoserapporten i 3.6): Dataene når ikke oss. Appen lagrer dem på enheten og får tilgang til dem fordi det er strengt nødvendig for funksjonene du uttrykkelig bruker (§ 25 ledd 2 nr. 2 TDDDG); i den grad personopplysninger behandles, er det nødvendig for bruken av appen (artikkel 6 nr. 1 bokstav b) i GDPR). Posisjon (3.1) og lufttrykk (3.2) leser appen bare med din tillatelse i systemet.</li>
+      <li data-quelle="4c4e8dba3c28"><strong>Behandling på enheten</strong> (3.1–3.4, 3.8 og opprettelsen av diagnoserapporten i 3.6): Dataene når ikke oss. Appen lagrer dem på enheten og får tilgang til dem fordi det er strengt nødvendig for funksjonene du uttrykkelig bruker (§ 25 ledd 2 nr. 2 TDDDG); i den grad personopplysninger behandles, er det nødvendig for bruken av appen (artikkel 6 nr. 1 bokstav b) i GDPR). Posisjon (3.1) og lufttrykket fra enheten (3.2) leser appen bare med din tillatelse i systemet; trykkverdier fra BaroWatch (3.2) overtar den bare når du velger denne kilden, og leser dem ellers bare for å kunne tilby kilden i innstillingene.</li>
       <li data-quelle="d26fb62490eb"><strong>Beregningsbuffer</strong> (3.5): ingen personopplysninger; lagring på enheten etter § 25 ledd 2 nr. 2 TDDDG.</li>
       <li data-quelle="b3ec8681c075"><strong>Diagnoserapport og support-e-post hos oss</strong> (3.6, 3.7): artikkel 6 nr. 1 bokstav b) i GDPR (behandling av henvendelsen din om appen), subsidiært bokstav f) (berettiget interesse i å besvare henvendelser og rette feil).</li>
       <li data-quelle="69cfaadb579d"><strong>Krasj- og ytelsesdata via Apple</strong> (4.2): ditt samtykke overfor Apple, artikkel 6 nr. 1 bokstav a) i GDPR.</li>
@@ -181,7 +184,7 @@
 
     <h2 data-quelle="34538baeda2c">14. Endringer</h2>
     <p data-quelle="c700f3601a28">Vi tilpasser denne personvernerklæringen når appens funksjoner eller de rettslige kravene endres. Den gjeldende versjonen finnes på denne adressen og er lenket i appen.</p>
-    <p data-quelle="dd114de91dc4">Versjon 1.4, sist oppdatert <time class="stand" datetime="2026-10-30">30. oktober 2026</time>.</p>
+    <p data-quelle="ea40d56dd1fa">Versjon 1.6, sist oppdatert <time class="stand" datetime="2026-12-23">23. desember 2026</time>.</p>
   </section>
 
   <footer>
